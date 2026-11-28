@@ -1,0 +1,96 @@
+/* 로즐린한인교회 공용 스타일. 색과 글꼴은 여기서만 바꾸면 모든 페이지에 적용됩니다. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f7f4f0,#16182a);--paper:light-dark(#ffffff,#1e2136);--ink:light-dark(#22243a,#eeeaf2);
+  --mute:light-dark(#5d6078,#aeb0c6);--line:light-dark(#e3ddd6,#33364f);
+  --dusk:#262a48;--glow:#f2b98a;--berry:light-dark(#a92e2b,#e2706a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond","Noto Serif KR",serif;font-weight:600;line-height:1.12;text-wrap:balance;margin:0}
+.ko{font-family:"Noto Serif KR",serif}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+h2{font-size:clamp(32px,4.2vw,48px)}
+h2 .ko{display:block;font-size:.5em;font-weight:500;color:var(--berry);margin-bottom:10px;letter-spacing:.02em}
+.txt p{margin:16px 0 0;max-width:62ch}
+.mute{color:var(--mute)}
+
+/* 상단 메뉴 */
+nav{position:fixed;inset:0 0 auto;z-index:10;display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px);color:#fff;transition:background .3s}
+nav.solid,nav.always{background:rgba(30,32,56,.94);backdrop-filter:blur(8px)}
+.brand{font-family:"Noto Serif KR",serif;font-weight:700;text-decoration:none;font-size:17px;white-space:nowrap}
+.brand small{display:block;font:500 12px/1 "Cormorant Garamond",serif;letter-spacing:.04em;opacity:.8}
+nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto}
+nav li a{display:block;padding:10px 12px;text-decoration:none;font-size:15px;white-space:nowrap;border-radius:8px}
+nav li a:hover,nav li a:focus-visible,nav li a[aria-current]{background:rgba(255,255,255,.14)}
+
+/* 첫 화면 그림 */
+.hero{position:relative;display:grid;align-items:end;color:#fff;background:var(--dusk) url(img/hero.jpg) 68% 70%/cover no-repeat;padding:120px max(5vw,18px) clamp(40px,7vw,88px)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(22,24,44,.86) 0%,rgba(22,24,44,.55) 42%,rgba(22,24,44,0) 70%),linear-gradient(0deg,rgba(22,24,44,.55),rgba(22,24,44,0) 40%)}
+.hero .wrap{position:relative;width:100%}
+.hero .pre{font:italic 500 clamp(18px,2vw,22px)/1.3 "Cormorant Garamond",serif;color:var(--glow);margin:0 0 12px}
+.hero h1{font-weight:500;letter-spacing:.01em}
+.hero p.lede{font-size:18px;max-width:34em;margin:18px 0 0;opacity:.92}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;text-decoration:none;font-weight:500;background:#fff;color:#22243a}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+.btn.dark{background:var(--dusk);color:#fff}
+.btn:focus-visible,nav a:focus-visible,.feature:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+
+/* 행사 배너와 카드 */
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit}
+.feature img{width:100%;height:100%;object-fit:cover;display:block;min-height:240px}
+.feature .body{padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;justify-content:center}
+.tag{display:inline-block;align-self:flex-start;font-size:13px;font-weight:500;color:var(--berry);border:1px solid currentColor;border-radius:99px;padding:2px 12px;margin-bottom:14px}
+.feature h3{font-size:clamp(28px,3.2vw,40px)}
+.feature .k{font:700 18px/1.4 "Noto Serif KR",serif;margin:6px 0 0}
+.feature .meta{margin:16px 0 0;color:var(--mute)}
+.feature .more{margin-top:20px;font-weight:500;color:var(--berry)}
+.feature:hover .more{text-decoration:underline}
+
+/* 예배 시간 */
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.times{list-style:none;margin:0;padding:0;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.times li{display:grid;grid-template-columns:7.5em 1fr;gap:14px;padding:18px 22px;border-top:1px solid var(--line)}
+.times li:first-child{border-top:0}
+.times b{font:600 22px/1.2 "Cormorant Garamond",serif;white-space:nowrap}
+.times span small{display:block;color:var(--mute);font-size:14px}
+.staff{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:22px}
+.staff div{font-size:14px;color:var(--mute)}.staff b{display:block;color:var(--ink);font-size:16px;font-weight:500}
+.map{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px}
+.map address{font-style:normal;font-size:18px;line-height:1.6}
+.map .btn{margin-top:18px}
+
+/* 콘서트 페이지 */
+.hooks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:36px}
+.hooks div{border-top:2px solid var(--ink);padding-top:16px}
+.hooks h3{font:700 19px/1.4 "Noto Serif KR",serif;margin-bottom:6px}
+.hooks p{margin:0;color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:44px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.facts div{padding:20px 22px;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0}
+.facts dt{font-size:13px;color:var(--mute)}
+.facts dd{margin:4px 0 0;font-weight:500}
+.free{display:inline-block;margin-top:22px;padding:6px 14px;border:1px solid rgba(255,255,255,.55);border-radius:99px;font-size:15px}
+.prog{background:var(--dusk);color:#eeeaf2}
+.prog .sub{color:#b9bbd3;max-width:60ch}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 40px;margin-top:40px}
+.act h3{font-size:24px;color:var(--glow)}
+.act .k{font:500 15px/1.4 "Noto Serif KR",serif;margin:2px 0 12px;color:#d9dbec}
+.act ol{margin:0;padding:0;list-style:none}
+.act li{display:grid;grid-template-columns:2.2em 1fr;padding:7px 0;border-top:1px solid rgba(255,255,255,.12)}
+.act li i{font-style:normal;color:#9496b4;font-variant-numeric:tabular-nums}
+.act li small{display:block;color:#a9abc6;font-size:13.5px}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:52px;padding-top:30px;border-top:1px solid rgba(255,255,255,.2)}
+.cast p{margin:0;font-size:15px;color:#c9cbe0}.cast b{display:block;color:#fff;font-weight:500;font-size:16px}
+
+footer{background:#14162a;color:#c9cbe0;padding:44px max(5vw,18px);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 60px;justify-content:space-between}
+footer b{color:#fff;font-family:"Noto Serif KR",serif}
+footer a{color:var(--glow)}
+
+@media(max-width:860px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}.two,.feature{grid-template-columns:minmax(0,1fr)}.feature img{min-height:0;aspect-ratio:16/9}}
+@media(max-width:600px){nav ul{display:none}.hooks{grid-template-columns:minmax(0,1fr)}.hero{background-position:72% 80%}.hero::before{background:linear-gradient(0deg,rgba(22,24,44,.9) 0%,rgba(22,24,44,.6) 55%,rgba(22,24,44,.25) 100%)}.times li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:no-preference){.hero .wrap>*{animation:rise .9s ease both}.hero .wrap>*:nth-child(2){animation-delay:.08s}.hero .wrap>*:nth-child(3){animation-delay:.16s}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
