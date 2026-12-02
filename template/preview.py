@@ -22,8 +22,10 @@ for n, p in enumerate(spec["posts"], 1):
     nav = (f'<div class="nav"><button type="button" class="pv" aria-label="이전">‹</button><span class="ct">1 / {len(imgs)}</span>'
            f'<button type="button" class="nx" aria-label="다음">›</button></div>') if len(imgs) > 1 else ""
     capbox = f'<p class="cap"><b>{acct}</b> {html.escape(cap)}</p>' if cap else '<p class="cap muted">스토리라서 캡션이 없습니다. 24시간 뒤 사라집니다.</p>'
+    st = p.get("status")
+    badge = f' <span class="badge {"ok" if st == "승인됨" else "wait"}">{html.escape(st)}</span>' if st else ""
     cards.append(f"""<article class="post" id="p{n}">
-<div class="meta"><span class="no">{n}</span><div><div class="when">{html.escape(p['when'])}</div><div class="sub">{html.escape(p['format'])} · {html.escape(p['id'])}</div></div></div>
+<div class="meta"><span class="no">{n}</span><div><div class="when">{html.escape(p['when'])}{badge}</div><div class="sub">{html.escape(p['format'])} · {html.escape(p['id'])}</div></div></div>
 <div class="ig{' story' if story else ''}">
 <div class="top"><span class="av">{html.escape(spec['account'][:1].upper())}</span><b>{acct}</b></div>
 <div class="track">{slides}</div>{nav}
@@ -65,6 +67,9 @@ main{{max-width:1240px;margin:0 auto;padding-block:20px 60px;display:grid;grid-t
 .ct{{font-variant-numeric:tabular-nums;color:var(--mute);font-size:13px;min-width:48px;text-align:center}}
 .cap{{white-space:pre-wrap;overflow-wrap:anywhere;padding:4px 14px 16px;margin:0;font-size:14px}}
 .muted{{color:var(--mute)}}
+.badge{{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;vertical-align:2px;margin-left:6px}}
+.ok{{background:light-dark(#e3f4e8,#14331d);color:light-dark(#17692f,#7fd79a)}}
+.wait{{background:light-dark(#fff1d6,#3a2c0c);color:light-dark(#8a5a00,#f4c869)}}
 h2{{font-size:15px;font-weight:600;color:var(--mute);margin:10px 2px 0}}
 footer{{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 48px;color:var(--mute)}}
 </style>
