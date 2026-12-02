@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 (수) 오후 6:00 뉴욕",
+ "updated": "2026-12-02 (수) 오후 6:50 뉴욕",
  "system": [
   {
    "name": "Windsor.ai (인스타 게시 엔진)",
@@ -9,7 +9,7 @@
   {
    "name": "GitHub roslynkmc",
    "state": "ok",
-   "note": "roslynkmc 저장소에 Claude 앱 설치 완료(12/2), 푸시 정상"
+   "note": "jsjviolin 협업자로 쓰기 정상(12/2), 푸시 동기화 확인"
   },
   {
    "name": "인스타 계정 연결",
@@ -23,8 +23,8 @@
   },
   {
    "name": "맥(로컬) 세션",
-   "state": "warn",
-   "note": "맥 메누하 루틴 4개 → 관제탑판 준비 완료(꺼짐). 맥 쪽을 끄면 다음 점검 때 관제탑판을 자동으로 켬"
+   "state": "ok",
+   "note": "모든 루틴 클라우드로 이전 완료. 맥이 잠자기여도 게시·점검 진행"
   },
   {
    "name": "GitHub jsjviolin/baton-marketing",
@@ -33,6 +33,12 @@
   }
  ],
  "todo": [
+  {
+   "urgency": "high",
+   "what": "메누하 12/3(목) 20:00 리허설 릴스: 클립 아직 없음(리허설 영상 폴더 비어 있음). 내일 오후까지 올리면 편집, 아니면 이번 주는 건너뜀",
+   "where": "Drive 01_메누하/04_자료/20261212 충신교회 리허설 영상",
+   "link": "https://drive.google.com/drive/folders/1SHSVFLKOpSH1RKVWitfyaUVecGSaz-bC"
+  },
   {
    "urgency": "mid",
    "what": "Windsor.ai 유료 전환 결정 (12/30 만료 전, Basic $23/월 추천)",
@@ -47,17 +53,17 @@
   },
   {
    "urgency": "mid",
+   "what": "메누하 12/6 공연 사진 3장, 캐럴 영상 원본(12/9·12/14 릴스)",
+   "where": "Drive 01_메누하 앙상블/04_자료"
+  },
+  {
+   "urgency": "mid",
    "what": "메누하 인스타 계획 v3 승인·질문 답변, 김신실·박문수 자료 폴더 링크",
    "where": "메누하 웹사이트 수정 세션"
   },
   {
-   "urgency": "mid",
-   "what": "메누하 자료: 12/2 리허설 클립, 12/6 공연 사진 3장, 캐럴 영상 원본",
-   "where": "Drive 01_메누하 앙상블/04_자료"
-  },
-  {
    "urgency": "low",
-   "what": "로즐린 바리톤 이름 · Nessun Dorma 대체 곡 · 테너 곡 확정",
+   "what": "로즐린 8·9번 바리톤 이름 확정 (5번 Bell Song·윤리나 확정, 로즐린 승인 게시물엔 곡명 영향 없음 확인)",
    "where": "확정되면 원본 문서→웹사이트→프로그램 공개 게시물 자동 진행"
   },
   {
@@ -185,6 +191,18 @@
    "when": "12/6 일 20:00",
    "acct": "Baton",
    "title": "Services · The full score",
+   "state": "scheduled"
+  },
+  {
+   "when": "12/2 수 20:00",
+   "acct": "메누하",
+   "title": "MENUHA IN SEOUL 티저 스토리",
+   "state": "scheduled"
+  },
+  {
+   "when": "12/8 화 20:00",
+   "acct": "메누하",
+   "title": "공연 해부 01 다섯 장면 (6장)",
    "state": "scheduled"
   }
  ],
@@ -389,6 +407,7 @@
   }
  ],
  "log": [
+  "12/2 18:45 점검: GitHub 동기화, 인스타 3계정 연결, 큐 3개 이상 없음, 로즐린 스토리 게시 확인, 프로그램 5번 곡 변경이 로즐린 게시물에 영향 없음 확인",
   "12/2 로즐린 기본 정보 3개 게시, SAVE THE DATE 스토리 게시(13:00)",
   "12/2 로즐린 콘서트 홍보 21개 예약 (Drive 승인 목록, sha256 검증)",
   "12/2 단체_로즐린 문서: 예배 시간·SNS 채움 / 기술_디자인: 로즐린 규칙·영어 표기 규칙 추가",
