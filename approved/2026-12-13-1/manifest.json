@@ -4,7 +4,7 @@
  "account": "roslynkmc",
  "action": "create_image_post",
  "post_at": "2026-12-13T20:00:00-05:00",
- "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인' / 2026-12-02 진요셉 지시로 캡션 끝에 Baton Marketing 크레딧 한 줄 추가(그 외 동일).",
  "dispatch": true,
  "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
  "images": [
@@ -14,5 +14,5 @@
   }
  ],
  "caption_file": "approved/2026-12-13-1/caption.txt",
- "caption_sha256": "7da34e75ca412c9fe5d1c5af7a62503f7af70b685454005041e62fbe798e9941"
+ "caption_sha256": "61a733162f9e2018a1729cdcefefc45027c8f93515d645eeb305b63f1fce575c"
 }
