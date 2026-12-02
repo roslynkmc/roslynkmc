@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 (수) 오후 5:05 뉴욕",
+ "updated": "2026-12-02 (수) 오후 6:00 뉴욕",
  "system": [
   {
    "name": "Windsor.ai (인스타 게시 엔진)",
@@ -64,6 +64,12 @@
    "urgency": "low",
    "what": "메누하 인스타 프로필 링크에 menuhaensemble.com",
    "where": "인스타 앱에서 직접"
+  },
+  {
+   "urgency": "low",
+   "what": "Baton 웹사이트 문구 '음악인 + 음악 단체'로 맞출지 결정",
+   "where": "원하시면 시안·미리보기 만들어 승인 요청",
+   "link": ""
   }
  ],
  "schedule": [
@@ -162,6 +168,24 @@
    "acct": "메누하",
    "title": "크리스마스 캘린더 01 릴스",
    "state": "wait"
+  },
+  {
+   "when": "12/2 수 20:00",
+   "acct": "Baton",
+   "title": "Launch · You play. We build the business.",
+   "state": "scheduled"
+  },
+  {
+   "when": "12/4 금 13:00",
+   "acct": "Baton",
+   "title": "Tip · Your first 3 seconds",
+   "state": "scheduled"
+  },
+  {
+   "when": "12/6 일 20:00",
+   "acct": "Baton",
+   "title": "Services · The full score",
+   "state": "scheduled"
   }
  ],
  "routines": [
@@ -254,7 +278,28 @@
    "when": "매일 10:06 · 13:06 · 20:06",
    "home": "관제탑",
    "state": "on",
-   "note": "맥 없이 게시. 12/7·12/9·12/11 승인본 준비 완료"
+   "note": "오늘 20:00 런칭 게시"
+  },
+  {
+   "name": "Baton 주간 게시물 준비",
+   "when": "월 9:23",
+   "home": "관제탑",
+   "state": "on",
+   "note": "음악인 + 음악 단체"
+  },
+  {
+   "name": "Baton 댓글 답장 초안",
+   "when": "매일 11:07 · 19:07",
+   "home": "관제탑",
+   "state": "on",
+   "note": "승인한 답장만 전송"
+  },
+  {
+   "name": "Baton 월간 리포트",
+   "when": "매월 1일 10:07",
+   "home": "관제탑",
+   "state": "on",
+   "note": "Drive 08_Baton 저장"
   }
  ],
  "sessions": [
@@ -353,6 +398,7 @@
   "12/2 roslynkmc GitHub 권한 해결, 밀린 커밋 3개 푸시",
   "12/2 Windsor 체험판 28일 남음 확인 → 12/27 알림 예약",
   "12/2 Baton 런칭 3개 영어 메인 검수(한글 부제 축소, 줄바꿈 3곳) → 승인 고정, 관제탑 게시 루틴 생성",
-  "12/2 Baton 저장소 권한 연결, 승인본 푸시·공개 URL 해시 확인"
+  "12/2 Baton 저장소 권한 연결, 승인본 푸시·공개 URL 해시 확인",
+  "12/2 Baton 오늘부터 게시(12/2·4·6), 음악인+음악 단체로 수정·승인, Baton 루틴 4개 관제탑 생성, 자동 점검에 Baton 포함"
  ]
 }
