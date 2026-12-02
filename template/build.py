@@ -102,7 +102,7 @@ def worship():
 <div class="abs kr" style="left:90px;top:660px;font-size:84px;font-weight:900;line-height:1.25;color:{INK}">주일 낮 예배</div>
 <div class="abs en" style="left:94px;top:775px;font-size:48px;font-style:italic;color:{GOLD}">Sunday Worship, every Sunday</div>
 <div class="abs" style="left:90px;right:90px;top:900px;height:2px;background:rgba(169,116,46,.35)"></div>
-<div class="abs" style="left:90px;top:940px;font-size:34px;line-height:1.75;color:{BODY}">새벽 · 수요 · 금요 예배와 다음 세대 예배까지<br>넘겨서 한 번에 보세요.</div>
+<div class="abs" style="left:90px;top:940px;font-size:34px;line-height:1.75;color:{BODY}">새벽 · 금요 예배와 다음 세대 예배까지<br>넘겨서 한 번에 보세요.</div>
 <div class="abs" style="right:96px;top:250px">{star(70)}</div>
 """, page="01 / 04")
 
@@ -128,10 +128,13 @@ def worship():
 <div class="abs kr" style="left:88px;top:280px;font-size:76px;font-weight:900;color:{INK}">주중에는</div>
 <div class="abs" style="left:90px;right:90px;top:400px;border-top:3px solid {GOLD2}">
 {row('5:45', 'AM', '새벽예배', 'Early Morning Prayer', '월–금')}
-{row('8:00', 'PM', '수요 성경공부', 'Wednesday Bible Study')}
 {row('8:45', 'PM', '금요 찬양예배', 'Friday Praise &amp; Prayer')}
 </div>
-<div class="note" style="right:96px;top:950px;font-size:30px;background:{INK};color:{LIGHT};transform:rotate(-2deg)">새벽 5:45, 진짜 새벽 맞습니다</div>
+<div class="note" style="right:96px;top:800px;font-size:30px;background:{INK};color:{LIGHT};transform:rotate(-2deg)">새벽 5:45, 진짜 새벽 맞습니다</div>
+<div class="abs" style="left:90px;right:90px;top:870px;padding:40px 44px;background:rgba(255,255,255,.55);border:2px solid rgba(169,116,46,.3)">
+<div class="kr" style="font-size:38px;font-weight:700;line-height:1.5;color:{INK}">“내 영광아 깰지어다 …<br>내가 새벽을 깨우리로다”</div>
+<div style="font-size:26px;color:{GOLD};margin-top:12px;letter-spacing:.04em">시편 57:8</div>
+<div style="font-size:28px;color:{BODY};margin-top:18px">금요일 밤엔 찬양과 기도로 한 주를 마무리합니다.</div></div>
 """, page="03 / 04")
 
     card(f"{pid}-4", f"""
