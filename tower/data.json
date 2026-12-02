@@ -25,15 +25,14 @@
    "name": "맥(로컬) 세션",
    "state": "warn",
    "note": "맥 메누하 루틴 4개 → 관제탑판 준비 완료(꺼짐). 맥 쪽을 끄면 다음 점검 때 관제탑판을 자동으로 켬"
+  },
+  {
+   "name": "GitHub jsjviolin/baton-marketing",
+   "state": "ok",
+   "note": "Claude 쓰기 권한 연결(12/2), Baton 승인본 푸시 완료"
   }
  ],
  "todo": [
-  {
-   "urgency": "high",
-   "what": "GitHub jsjviolin/baton-marketing 에 Claude 쓰기 권한 주기 (12/7 20:00 전)",
-   "where": "github.com/apps/claude → Configure → jsjviolin → baton-marketing 추가. Baton 3개 승인본이 이것만 기다림",
-   "link": "https://github.com/apps/claude"
-  },
   {
    "urgency": "mid",
    "what": "Windsor.ai 유료 전환 결정 (12/30 만료 전, Basic $23/월 추천)",
@@ -255,7 +254,7 @@
    "when": "매일 10:06 · 13:06 · 20:06",
    "home": "관제탑",
    "state": "on",
-   "note": "맥 없이 게시. 승인본 GitHub 푸시 필요"
+   "note": "맥 없이 게시. 12/7·12/9·12/11 승인본 준비 완료"
   }
  ],
  "sessions": [
@@ -268,7 +267,7 @@
   {
    "title": "마케팅 웹사이트 및 인스타 자동화 (Baton)",
    "state": "working",
-   "next": "관제탑으로 이전, 3개 승인 완료(푸시 대기)",
+   "next": "관제탑으로 이전 완료, 12/7 20:00 첫 게시",
    "where": "맥"
   },
   {
@@ -353,6 +352,7 @@
   "12/2 맥 메누하 루틴 4개 정리됨 → 관제탑판 4개(게시 담당·주간·댓글·월간) 켬. 1회용 게시 예약은 그대로",
   "12/2 roslynkmc GitHub 권한 해결, 밀린 커밋 3개 푸시",
   "12/2 Windsor 체험판 28일 남음 확인 → 12/27 알림 예약",
-  "12/2 Baton 런칭 3개 영어 메인 검수(한글 부제 축소, 줄바꿈 3곳) → 승인 고정, 관제탑 게시 루틴 생성"
+  "12/2 Baton 런칭 3개 영어 메인 검수(한글 부제 축소, 줄바꿈 3곳) → 승인 고정, 관제탑 게시 루틴 생성",
+  "12/2 Baton 저장소 권한 연결, 승인본 푸시·공개 URL 해시 확인"
  ]
 }
