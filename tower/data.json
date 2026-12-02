@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 (수) 오후 5:00 뉴욕",
+ "updated": "2026-12-02 (수) 오후 5:05 뉴욕",
  "system": [
   {
    "name": "Windsor.ai (인스타 게시 엔진)",
@@ -29,16 +29,16 @@
  ],
  "todo": [
   {
+   "urgency": "high",
+   "what": "GitHub jsjviolin/baton-marketing 에 Claude 쓰기 권한 주기 (12/7 20:00 전)",
+   "where": "github.com/apps/claude → Configure → jsjviolin → baton-marketing 추가. Baton 3개 승인본이 이것만 기다림",
+   "link": "https://github.com/apps/claude"
+  },
+  {
    "urgency": "mid",
    "what": "Windsor.ai 유료 전환 결정 (12/30 만료 전, Basic $23/월 추천)",
    "where": "Windsor.ai 요금제",
    "link": "https://onboard.windsor.ai/connect?next=/app/pricing&user=MjE0OTEyNjIyMA.Z_AE5wPh67KSYiHYUOIUMtXWRWo"
-  },
-  {
-   "urgency": "mid",
-   "what": "Baton 런칭 게시물 3개 승인 (12/7~)",
-   "where": "마케팅 웹사이트 및 인스타 자동화 세션",
-   "link": "https://claude.ai/artifact/CX2BFAcs1PDzfxFKxrHkzs"
   },
   {
    "urgency": "mid",
@@ -249,6 +249,13 @@
    "home": "인센티브 세션",
    "state": "on",
    "note": "Baton"
+  },
+  {
+   "name": "Baton 게시 담당",
+   "when": "매일 10:06 · 13:06 · 20:06",
+   "home": "관제탑",
+   "state": "on",
+   "note": "맥 없이 게시. 승인본 GitHub 푸시 필요"
   }
  ],
  "sessions": [
@@ -260,8 +267,8 @@
   },
   {
    "title": "마케팅 웹사이트 및 인스타 자동화 (Baton)",
-   "state": "blocked",
-   "next": "런칭 게시물 3개 승인",
+   "state": "working",
+   "next": "관제탑으로 이전, 3개 승인 완료(푸시 대기)",
    "where": "맥"
   },
   {
@@ -345,6 +352,7 @@
   "12/2 관제탑 페이지 생성, 메누하 루틴 4개 관제탑판 생성(꺼진 상태), 메누하 저장소 푸시 권한 확인",
   "12/2 맥 메누하 루틴 4개 정리됨 → 관제탑판 4개(게시 담당·주간·댓글·월간) 켬. 1회용 게시 예약은 그대로",
   "12/2 roslynkmc GitHub 권한 해결, 밀린 커밋 3개 푸시",
-  "12/2 Windsor 체험판 28일 남음 확인 → 12/27 알림 예약"
+  "12/2 Windsor 체험판 28일 남음 확인 → 12/27 알림 예약",
+  "12/2 Baton 런칭 3개 영어 메인 검수(한글 부제 축소, 줄바꿈 3곳) → 승인 고정, 관제탑 게시 루틴 생성"
  ]
 }
