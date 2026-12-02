@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-20-S2",
+ "title": "당일: 오늘 저녁 6:30",
+ "account": "roslynkmc",
+ "action": "create_story",
+ "post_at": "2026-12-20T13:00:00-05:00",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-20-S2/2026-12-20-S2.jpg",
+   "sha256": "696756f272de4b5edbb42e549d316b7bc02af4662dbfbfa75738842b7ea69774"
+  }
+ ]
+}

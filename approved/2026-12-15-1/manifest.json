@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-15-1",
+ "title": "음악감독 진요셉",
+ "account": "roslynkmc",
+ "action": "create_image_post",
+ "post_at": "2026-12-15T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-15-1/2026-12-15-1-1.jpg",
+   "sha256": "4766dd06e5a117a0eec3ac283f88d77f17af1619d87c629c61e5eb680662ff93"
+  }
+ ],
+ "caption_file": "approved/2026-12-15-1/caption.txt",
+ "caption_sha256": "6dcdf40598cf1c4f4d3b7739babb92681adfdb1b012a90c3c0d4fa5e3cfdb06f"
+}

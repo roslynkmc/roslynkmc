@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-07-1",
+ "title": "테너 박종현",
+ "account": "roslynkmc",
+ "action": "create_carousel_post",
+ "post_at": "2026-12-07T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-07-1/2026-12-07-1-1.jpg",
+   "sha256": "cce6b0c5254bfae1db8c8915e278ae030b6e92443f38c59cecc218c33bd35cf4"
+  },
+  {
+   "path": "approved/2026-12-07-1/2026-12-07-1-2.jpg",
+   "sha256": "1a8b04c31e1ddbb147bf64a2a62e483429f7381e1dc3b244ede6c0c05ac4f1fd"
+  }
+ ],
+ "caption_file": "approved/2026-12-07-1/caption.txt",
+ "caption_sha256": "2d76e4d665038952b23c35e6108c5ffc3a8ef60348a22f661343213d062c39b4"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-16-S1",
+ "title": "D-4 생중계",
+ "account": "roslynkmc",
+ "action": "create_story",
+ "post_at": "2026-12-16T13:00:00-05:00",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-16-S1/2026-12-16-S1.jpg",
+   "sha256": "be847e5b3370fd9556c90137f1e0bc945a924c7aa83ddcbe78f994ddd9f0d0d9"
+  }
+ ]
+}

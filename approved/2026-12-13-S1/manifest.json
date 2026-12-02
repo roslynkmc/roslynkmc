@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-13-S1",
+ "title": "주일 예배 초대",
+ "account": "roslynkmc",
+ "action": "create_story",
+ "post_at": "2026-12-13T10:00:00-05:00",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-13-S1/2026-12-13-S1.jpg",
+   "sha256": "bbe739b3f3c5ea4df631590baaf39f4bdcf71bd4982e42606c01a0df70e46cd1"
+  }
+ ]
+}

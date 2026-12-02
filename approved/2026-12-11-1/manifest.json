@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-11-1",
+ "title": "유튜브 생중계 안내",
+ "account": "roslynkmc",
+ "action": "create_image_post",
+ "post_at": "2026-12-11T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-11-1/2026-12-11-1-1.jpg",
+   "sha256": "0ceb7fecdd95d5d8cba93ed50ab08d3c3fb742b64a09785c24bc890d582bd481"
+  }
+ ],
+ "caption_file": "approved/2026-12-11-1/caption.txt",
+ "caption_sha256": "bc67646c39a7731612d3a5f77ccc435c647eaea9e9a02c1056650731796dabcf"
+}

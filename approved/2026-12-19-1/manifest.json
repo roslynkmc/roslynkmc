@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-19-1",
+ "title": "내일입니다",
+ "account": "roslynkmc",
+ "action": "create_image_post",
+ "post_at": "2026-12-19T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-19-1/2026-12-19-1-1.jpg",
+   "sha256": "e6d2e475bfa43d5490f52098aefbb1f3f8b997e4e91194debd94fb8af7359f69"
+  }
+ ],
+ "caption_file": "approved/2026-12-19-1/caption.txt",
+ "caption_sha256": "6daa6f656c3dd1966601d27ec49413a187cf7d1c5607ce7dec602dba1a5680db"
+}

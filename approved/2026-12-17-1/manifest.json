@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-17-1",
+ "title": "English: Concert for Our Neighbors",
+ "account": "roslynkmc",
+ "action": "create_image_post",
+ "post_at": "2026-12-17T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-17-1/2026-12-17-1-1.jpg",
+   "sha256": "2f093ee789a53bea7106fec9994fd95e06740e45bd9392f15cd6f0a06961681b"
+  }
+ ],
+ "caption_file": "approved/2026-12-17-1/caption.txt",
+ "caption_sha256": "aa5a5610c009943e82686321426564b47133f633b6b31fa832435c79f0d7026e"
+}

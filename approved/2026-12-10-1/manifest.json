@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-10-1",
+ "title": "음악 + 연극",
+ "account": "roslynkmc",
+ "action": "create_image_post",
+ "post_at": "2026-12-10T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-10-1/2026-12-10-1-1.jpg",
+   "sha256": "fd9eabd70c2f98aee5a3b59af02bce9240ec5ae1cf9ca274627c2488cbbe347c"
+  }
+ ],
+ "caption_file": "approved/2026-12-10-1/caption.txt",
+ "caption_sha256": "a1048b7cc300621b73e2c93c44345fb6dbad3f42a1614d62b231f032c81428ec"
+}

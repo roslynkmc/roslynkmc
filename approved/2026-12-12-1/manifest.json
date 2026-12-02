@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-12-1",
+ "title": "이 공연의 메시지: 임마누엘",
+ "account": "roslynkmc",
+ "action": "create_image_post",
+ "post_at": "2026-12-12T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-12-1/2026-12-12-1-1.jpg",
+   "sha256": "aa5dae9ca5867d456bd2128d5735bfe102bf0db4678e477f538930bbf076edde"
+  }
+ ],
+ "caption_file": "approved/2026-12-12-1/caption.txt",
+ "caption_sha256": "46fab7dd08fc6997a3c695c50a881cd59c412c1c73c12c4bd8d63c1243bf6b2c"
+}

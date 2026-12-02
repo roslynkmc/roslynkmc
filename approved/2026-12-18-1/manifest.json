@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-18-1",
+ "title": "처음 오시는 분께 Q&A",
+ "account": "roslynkmc",
+ "action": "create_carousel_post",
+ "post_at": "2026-12-18T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-18-1/2026-12-18-1-1.jpg",
+   "sha256": "3385d16cb3e4a52be8723e1758aba67f2d4ff8fe8a348a4250f4a8929855f8de"
+  },
+  {
+   "path": "approved/2026-12-18-1/2026-12-18-1-2.jpg",
+   "sha256": "25c56574eb98c093f8b8ec182a91b3e079d732ba4a1fd2c68bc8101626a8e9f3"
+  }
+ ],
+ "caption_file": "approved/2026-12-18-1/caption.txt",
+ "caption_sha256": "49ff91e8b1aa8f248b08948aea10beea8db481c65a1b5c0d1e964d43fec83d27"
+}
