@@ -1,6 +1,6 @@
 # ig-media (로즐린한인교회 인스타그램 이미지 전용 브랜치)
 
-웹사이트(main)와 분리된 브랜치. 인스타그램 @roslyn_kmc 게시용 이미지의 공개 URL을 만들기 위해 쓴다.
+웹사이트(main)와 분리된 브랜치. 인스타그램 @roslynkmc 게시용 이미지의 공개 URL을 만들기 위해 쓴다.
 공개 URL: https://raw.githubusercontent.com/roslynkmc/roslynkmc/<커밋SHA>/<경로>
 
 - approved/<게시ID>/ : 요셉 님이 채팅에서 승인한 게시 이미지 + caption.txt + manifest.json (바꾸지 않는다)

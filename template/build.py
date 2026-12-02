@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""로즐린한인교회 인스타(@roslyn_kmc) 이미지 생성기 (HTML -> headless Chrome -> JPEG).
+"""로즐린한인교회 인스타(@roslynkmc) 이미지 생성기 (HTML -> headless Chrome -> JPEG).
 
 메누하 ig-media/template/build.py 와 같은 구조. 색과 글꼴은 roslynkmc.com(style.css) 기준.
 사용: python3 build.py [함수 이름 ...]   (예: python3 build.py w1)
@@ -55,7 +55,7 @@ def logo(x=80, y=64, color=CREAM, mk=GOLD):
 
 
 def foot(color=CREAM):
-    return f'<div class="foot" style="color:{color}"><span>roslynkmc.com</span><span>@roslyn_kmc</span></div>'
+    return f'<div class="foot" style="color:{color}"><span>roslynkmc.com</span><span>@roslynkmc</span></div>'
 
 
 def photo(img, x, y, w, h, pos="center", radius=0):
