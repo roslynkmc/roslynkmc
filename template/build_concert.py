@@ -9,6 +9,7 @@ from build import (render, card, frame, header, footer, photo, star, eyebrow,
 
 NIGHTBG = f'<div class="abs" style="inset:0;background:{NIGHT}"></div>'
 TITLE_KO, TITLE_EN = "낯선 땅, 거룩한 밤", "A Strange Land, A Holy Night"
+CHANGE = '<div class="abs" style="left:90px;right:90px;bottom:232px;font-size:24px;letter-spacing:.02em;color:{c}">※ 프로그램은 사정에 따라 바뀔 수 있습니다 · Program subject to change</div>'
 
 
 def tag(dark=True):
@@ -79,32 +80,33 @@ def stories():
 
 # ---------------------------------------------------------------- 피드
 def story_map():
-    """12/5 이야기 지도: 표지 + 5장."""
+    """12/5 이야기 지도: 표지 + 5장 (곡명 없이 장면만, 프로그램 변경 가능 표시)."""
     pid = "2026-12-05-1"
     card(f"{pid}-1", f"""
 <div class="abs" style="left:90px;top:230px">{eyebrow('THE STORY MAP · 이야기 지도', color=PALEGOLD, line=PALEGOLD)}</div>
-<div class="abs en" style="left:80px;top:290px;font-size:300px;font-weight:700;line-height:1;color:{LIGHT}">16<span style="font-size:90px;color:{PALEGOLD};margin-left:20px">songs</span></div>
-<div class="abs kr" style="left:86px;top:620px;font-size:80px;font-weight:900;line-height:1.3;color:{LIGHT}">한 편의 이야기로<br>이어집니다</div>
-<div class="abs" style="left:90px;top:860px;font-size:34px;line-height:1.75;color:{LIGHT};opacity:.9">배우의 나레이션이 노래와 노래 사이를 잇고,<br>다섯 장면을 지나 성탄의 기쁨에 닿습니다.</div>
-{bar()}""", dark=True, page="01 / 06", bg_extra=NIGHTBG)
+<div class="abs en" style="left:80px;top:290px;font-size:300px;font-weight:700;line-height:1;color:{LIGHT}">5<span style="font-size:90px;color:{PALEGOLD};margin-left:20px">scenes</span></div>
+<div class="abs kr" style="left:86px;top:620px;font-size:80px;font-weight:900;line-height:1.3;color:{LIGHT}">다섯 장면,<br>한 편의 이야기</div>
+<div class="abs" style="left:90px;top:860px;font-size:34px;line-height:1.75;color:{LIGHT};opacity:.9">배우의 나레이션이 노래와 노래 사이를 잇습니다.<br><span class="en" style="font-size:38px;font-style:italic;color:{PALEGOLD}">Five scenes, one story, told in music and words.</span></div>
+{CHANGE.format(c=PALEGOLD)}{bar()}""", dark=True, page="01 / 06", bg_extra=NIGHTBG)
     chapters = [
-        ("PROLOGUE", "낯선 도시의<br>겨울밤", "Come, Adore the Newborn King! · 찬양대<br>Esta Noche · 테너 박종현<br>Nos Galan · 소프라노 송가은<br>Piazzolla – Invierno Porteño · 피아노 트리오", False),
-        ("CHAPTER 1", "바다를<br>건너온 사람", "소프라노 윤리나의 아리아<br>Kreisler – Liebesleid · 바이올린 진찬희", True),
-        ("CHAPTER 2", "낯선 땅에서<br>만난 사람들", "Offenbach – Doll Song · 소프라노 송가은<br>Mozart – Papageno &amp; Papagena · 소프라노 성주희<br>Puccini – Nessun Dorma · 테너 박종현<br>Amor Dei · 첼로 진은애", False),
-        ("CHAPTER 3", "참된 사랑,<br>임마누엘", "Cradle Song<br>All Glory Be to God on High!<br>Rise Up, Shepherd, Go Tell It!<br>· 글로리아 찬양대", True),
-        ("FINALE", "은혜와 평강", "O Holy Night · 테너 박종현, 찬양대<br>Rutter – Rejoice and Be Merry · 찬양대", False),
+        ("PROLOGUE", "낯선 도시의<br>겨울밤", "A Winter Night in a Strange City", "찬양대가 성탄의 노래로 문을 열고,<br>솔리스트와 피아노 트리오가 겨울밤을 그립니다.", False),
+        ("CHAPTER 1", "바다를<br>건너온 사람", "The One Who Crossed the Sea", "고향을 떠나온 사람의 노래.<br>아리아와 바이올린이 그 마음을 들려줍니다.", True),
+        ("CHAPTER 2", "낯선 땅에서<br>만난 사람들", "Neighbors in a Strange Land", "외로움 속에서 만난 이웃들.<br>아리아와 이중창, 첼로가 이어집니다.", False),
+        ("CHAPTER 3", "참된 사랑,<br>임마누엘", "True Love, Immanuel", "그 모든 밤에 함께 계셨던 하나님.<br>글로리아 찬양대의 성가.", True),
+        ("FINALE", "은혜와 평강", "Grace and Peace", "모든 출연진이 함께 부르는<br>성탄의 기쁨.", False),
     ]
-    for i, (lab, ko, songs, dark) in enumerate(chapters, start=2):
+    for i, (lab, ko, en, desc, dark) in enumerate(chapters, start=2):
         c = LIGHT if dark else INK; s = PALEGOLD if dark else GOLD; body = LIGHT if dark else BODY
         card(f"{pid}-{i}", f"""
 <div class="abs" style="left:90px;top:230px">{eyebrow(lab, color=s, line=s)}</div>
 <div class="abs en" style="right:90px;top:200px;font-size:200px;font-weight:700;line-height:1;color:{s};opacity:.35">{i-1}</div>
 <div class="abs kr" style="left:86px;top:300px;font-size:110px;font-weight:900;line-height:1.2;color:{c}">{ko}</div>
-<div class="abs" style="left:90px;right:90px;top:640px;border-top:3px solid {GOLD2};padding-top:36px;font-size:40px;line-height:1.85;color:{body}">{songs}</div>
-{bar(dark)}""", dark=dark, page=f"0{i} / 06", bg_extra=NIGHTBG if dark else "")
+<div class="abs en" style="left:90px;top:580px;font-size:46px;font-style:italic;color:{s}">{en}</div>
+<div class="abs" style="left:90px;right:90px;top:680px;border-top:3px solid {GOLD2};padding-top:36px;font-size:40px;line-height:1.7;color:{body}">{desc}</div>
+{CHANGE.format(c=s)}{bar(dark)}""", dark=dark, page=f"0{i} / 06", bg_extra=NIGHTBG if dark else "")
 
 
-def person_slide(name_id, img, pos, ko, en, part, lines, songs, page, dark=False, note=None):
+def person_slide(name_id, img, pos, ko, en, part, lines, page, dark=False, note=None):
     c = LIGHT if dark else INK; s = PALEGOLD if dark else GOLD; body = LIGHT if dark else BODY
     n = f'<div class="note" style="right:96px;top:600px;font-size:28px;background:{CREAM if dark else INK};color:{INK if dark else LIGHT};transform:rotate(-2deg)">{note}</div>' if note else ""
     card(name_id, f"""
@@ -112,22 +114,22 @@ def person_slide(name_id, img, pos, ko, en, part, lines, songs, page, dark=False
 <div class="abs" style="left:40px;right:40px;top:520px;height:140px;background:linear-gradient(180deg,rgba(0,0,0,0),{INK if dark else CREAM})"></div>
 <div class="abs cap" style="left:90px;top:690px;font-size:28px;color:{s}">{part}</div>
 <div class="abs" style="left:86px;top:735px;display:flex;align-items:baseline;gap:24px"><span class="kr" style="font-size:96px;font-weight:900;color:{c}">{ko}</span><span class="en" style="font-size:52px;font-style:italic;color:{s}">{en}</span></div>
-<div class="abs" style="left:90px;right:90px;top:870px;font-size:31px;line-height:1.75;color:{body}">{lines}</div>
-<div class="abs" style="left:90px;right:90px;top:1090px;font-size:28px;color:{s}"><b>12.20 무대</b> &nbsp;{songs}</div>
+<div class="abs en" style="left:90px;right:90px;top:868px;font-size:36px;font-weight:500;line-height:1.5;color:{body}">{lines}</div>
 {bar(dark)}{n}""", dark=dark, page=page)
 
 
 def tenor():
     pid = "2026-12-07-1"
     person_slide(f"{pid}-1", "jonghyun-park.jpg", "50% 22%", "박종현", "Jonghyun Park", "TENOR · 테너",
-                 "메트로폴리탄 오페라 린드만 영아티스트 1년 차.<br>이번 시즌 「마술피리」로 메트 무대에 데뷔합니다.<br>서울대학교 · 예일대학교 졸업",
-                 "Esta Noche · Nessun Dorma · O Holy Night", "01 / 02", dark=True, note="메트 테너가 우리 교회에 옵니다 (진짜로요)")
+                 "Lindemann Young Artist, The Metropolitan Opera<br>Met debut this season in <i>The Magic Flute</i><br>Seoul National University · Yale University",
+                 "01 / 02", dark=True, note="메트 테너가 우리 교회에 옵니다 (진짜로요)")
     card(f"{pid}-2", f"""
 <div class="abs" style="left:90px;top:230px">{eyebrow('PRESS · 평')}</div>
 <div class="abs en" style="left:80px;top:270px;font-size:240px;font-weight:700;line-height:1;color:{GOLD2}">“</div>
 <div class="abs en" style="left:90px;right:90px;top:450px;font-size:62px;font-style:italic;font-weight:500;line-height:1.3;color:{INK}">a ravishingly beautiful, note-perfect performance</div>
 <div class="abs" style="left:90px;top:690px;font-size:30px;letter-spacing:.08em;color:{GOLD}">— San Francisco Chronicle</div>
-<div class="abs kr" style="left:90px;right:90px;top:800px;font-size:40px;font-weight:700;line-height:1.6;color:{INK}">12월 20일, 그 목소리로<br>「O Holy Night」를 듣습니다.</div>
+<div class="abs kr" style="left:90px;right:90px;top:800px;font-size:40px;font-weight:700;line-height:1.6;color:{INK}">12월 20일, 그 목소리를<br>로즐린에서 듣습니다.</div>
+<div class="abs en" style="left:90px;top:960px;font-size:36px;font-style:italic;color:{GOLD}">Hear him live in Roslyn Heights on Dec 20.</div>
 {bar(False)}""", page="02 / 02")
 
 
@@ -140,15 +142,16 @@ def sopranos():
 <div style="width:430px;height:430px;background:url({(__import__('build').SRC / 'gaeun-song.jpg').as_uri()}) 50% 25%/cover"></div>
 <div style="width:430px;height:430px;background:url({(__import__('build').SRC / 'juhee-sung.jpg').as_uri()}) 50% 25%/cover"></div></div>
 <div class="abs" style="left:90px;top:1030px;display:flex;gap:30px;width:890px">
-<div class="kr" style="width:430px;font-size:40px;font-weight:700;color:{LIGHT}">송가은</div><div class="kr" style="width:430px;font-size:40px;font-weight:700;color:{LIGHT}">성주희</div></div>
+<div style="width:430px"><span class="kr" style="font-size:40px;font-weight:700;color:{LIGHT};margin-right:14px">송가은</span><span class="en" style="font-size:32px;font-style:italic;color:{PALEGOLD}">Gaeun Song</span></div>
+<div style="width:430px"><span class="kr" style="font-size:40px;font-weight:700;color:{LIGHT};margin-right:14px">성주희</span><span class="en" style="font-size:32px;font-style:italic;color:{PALEGOLD}">Juhee Sung</span></div></div>
 <div class="note" style="right:96px;top:440px;font-size:28px;background:{CREAM};color:{INK};transform:rotate(2deg)">고음 주의: 샹들리에는 무사합니다</div>
 {bar()}""", dark=True, page="01 / 03", bg_extra=NIGHTBG)
     person_slide(f"{pid}-2", "gaeun-song.jpg", "50% 22%", "송가은", "Gaeun Song", "COLORATURA SOPRANO",
-                 "Opera Index Competition 입상.<br>2026년 Korngold 「Die stumme Serenade」 미국 초연에서 Louise 역.<br>서울대학교 졸업 · 메네스 음대 석사과정",
-                 "Nos Galan · Doll Song", "02 / 03")
+                 "Prize winner, Opera Index Competition<br>Louise in the U.S. premiere of Korngold&#39;s <i>Die stumme Serenade</i><br>Seoul National University · Mannes School of Music",
+                 "02 / 03")
     person_slide(f"{pid}-3", "juhee-sung.jpg", "50% 18%", "성주희", "Juhee Sung", "SOPRANO",
-                 "예술의전당 「박쥐」로 오페라 데뷔.<br>코리아헤럴드 음악콩쿠르 2위.<br>한국예술종합학교 졸업 · 메네스 음대 석사과정",
-                 "Mozart – Papageno &amp; Papagena 이중창", "03 / 03")
+                 "Opera debut in <i>Die Fledermaus</i> at Seoul Arts Center<br>2nd Prize, Korea Herald Music Competition<br>Korea National University of Arts · Mannes School of Music",
+                 "03 / 03")
 
 
 def trio():
@@ -156,49 +159,36 @@ def trio():
     card(f"{pid}-1", f"""
 <div class="abs" style="left:90px;top:230px">{eyebrow('ENSEMBLE MENUHA · 앙상블 메누하', color=PALEGOLD, line=PALEGOLD)}</div>
 <div class="abs kr" style="left:86px;top:290px;font-size:96px;font-weight:900;line-height:1.25;color:{LIGHT}">피아노, 바이올린,<br>첼로</div>
-<div class="abs en" style="left:90px;top:540px;font-size:54px;font-style:italic;color:{PALEGOLD}">Piazzolla – Invierno Porteño</div>
+<div class="abs en" style="left:90px;top:540px;font-size:54px;font-style:italic;color:{PALEGOLD}">Piano · Violin · Cello</div>
 <div class="abs" style="left:90px;top:640px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;width:900px">
 <div style="height:300px;background:url({(__import__('build').SRC / 'jihye-yang.jpg').as_uri()}) 50% 25%/cover"></div>
 <div style="height:300px;background:url({(__import__('build').SRC / 'chanhee-jin.jpg').as_uri()}) 50% 30%/cover"></div>
 <div style="height:300px;background:url({(__import__('build').SRC / 'eunae-jin.jpg').as_uri()}) 60% 25%/cover"></div></div>
 <div class="abs" style="left:90px;top:960px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;width:900px">
 <div class="kr" style="font-size:34px;font-weight:700;color:{LIGHT}">양지혜</div><div class="kr" style="font-size:34px;font-weight:700;color:{LIGHT}">진찬희</div><div class="kr" style="font-size:34px;font-weight:700;color:{LIGHT}">진은애</div></div>
-<div class="note" style="right:96px;top:1030px;font-size:27px;background:{CREAM};color:{INK};transform:rotate(-2deg)">부에노스아이레스의 겨울은 생각보다 뜨겁습니다</div>
+<div class="note" style="right:96px;top:1030px;font-size:27px;background:{CREAM};color:{INK};transform:rotate(-2deg)">첼로는 자리를 하나 더 차지합니다</div>
 {bar()}""", dark=True, page="01 / 04", bg_extra=NIGHTBG)
     person_slide(f"{pid}-2", "jihye-yang.jpg", "50% 22%", "양지혜", "Jihye Yang", "PIANO · 피아노",
-                 "메네스 음대 클래식피아노 석사, 협연피아노 두 번째 석사과정.<br>카네기홀 · 앨리스 털리홀 연주.<br>로즐린 글로리아 찬양대 반주자",
-                 "Invierno Porteño · 찬양대 반주", "02 / 04")
+                 "Mannes School of Music, M.M. Classical Piano<br>Carnegie Hall · Alice Tully Hall<br>Accompanist, Roslyn Gloria Choir", "02 / 04")
     person_slide(f"{pid}-3", "chanhee-jin.jpg", "50% 30%", "진찬희", "Chanhee Jin", "VIOLIN · 바이올린",
-                 "줄리어드 예비학교 전액장학생, 2024–25 악장.<br>2025 줄리어드 예비학교 협주곡 콩쿠르 우승.<br>세 살에 바이올린을 시작했습니다.",
-                 "Invierno Porteño · Kreisler – Liebesleid", "03 / 04")
+                 "Full scholarship, Juilliard Pre-College<br>Winner, 2025 Juilliard Pre-College Concerto Competition<br>Started the violin at age three", "03 / 04")
     person_slide(f"{pid}-4", "eunae-jin.jpg", "62% 22%", "진은애", "Eunae Jin", "CELLO · 첼로",
-                 "커티스 음악원 AD(전액장학), 줄리어드 석사.<br>카네기홀 · 케네디센터 연주.<br>메네스 음대 PDPL 과정",
-                 "Invierno Porteño · Amor Dei", "04 / 04")
+                 "Artist Diploma, Curtis Institute of Music<br>M.M., The Juilliard School<br>Carnegie Hall · Kennedy Center", "04 / 04")
 
 
-def oholynight():
+def theatre():
+    """12/10 음악 + 연극 (곡명 없이)."""
     pid = "2026-12-10-1"
     card(f"{pid}-1", f"""
-<div class="abs" style="left:90px;top:230px">{eyebrow('SONG STORY · 곡 이야기', color=PALEGOLD, line=PALEGOLD)}</div>
-<div class="abs en" style="left:84px;top:290px;font-size:170px;font-weight:700;font-style:italic;line-height:1;color:{LIGHT}">O Holy<br>Night</div>
-<div class="abs kr" style="left:90px;top:660px;font-size:56px;font-weight:900;line-height:1.4;color:{PALEGOLD}">이 노래는 원래<br>프랑스어였습니다</div>
-<div class="abs" style="left:90px;top:870px;font-size:32px;line-height:1.75;color:{LIGHT}">넘겨서 1847년 프랑스의 한 성탄 전야로 가 보세요.</div>
-<div class="abs" style="right:96px;top:300px">{star(100, PALEGOLD)}</div>
-{bar()}""", dark=True, page="01 / 03", bg_extra=NIGHTBG)
-    card(f"{pid}-2", f"""
-<div class="abs" style="left:90px;top:230px">{eyebrow('1847 · FRANCE')}</div>
-<div class="abs kr" style="left:86px;top:290px;font-size:70px;font-weight:900;line-height:1.35;color:{INK}">시인이 쓰고,<br>오페라 작곡가가<br>곡을 붙였습니다</div>
-<div class="abs" style="left:90px;right:90px;top:580px;border-top:3px solid {GOLD2};padding-top:36px;font-size:33px;line-height:1.85;color:{BODY}">
-<b style="color:{INK}">시</b> &nbsp;플라시드 카포 「Minuit, chrétiens」 (자정, 그리스도인들이여)<br>
-<b style="color:{INK}">곡</b> &nbsp;아돌프 아당, 발레 「지젤」의 작곡가<br>
-<b style="color:{INK}">영어</b> &nbsp;1855년 미국의 존 설리번 드와이트가 옮김<br><br>
-그렇게 프랑스의 성탄 전야 노래가<br>바다를 건너 온 세상의 노래가 되었습니다.</div>
-{bar(False)}""", page="02 / 03")
-    card(f"{pid}-3", f"""
-<div class="abs" style="left:90px;top:230px">{eyebrow('12.20 · FINALE', color=PALEGOLD, line=PALEGOLD)}</div>
-<div class="abs kr" style="left:86px;top:290px;font-size:84px;font-weight:900;line-height:1.3;color:{LIGHT}">바다를 건너온 노래를,<br>바다를 건너온<br>우리가 부릅니다</div>
-<div class="abs" style="left:90px;top:680px;font-size:36px;line-height:1.8;color:{LIGHT}">피날레 「O Holy Night」<br><span style="color:{PALEGOLD}">테너 박종현 · 로즐린 글로리아 찬양대</span></div>
-{bar()}""", dark=True, page="03 / 03", bg_extra=NIGHTBG)
+<div class="abs" style="left:90px;top:230px">{eyebrow('MUSIC + THEATRE · 음악과 연극', color=PALEGOLD, line=PALEGOLD)}</div>
+<div class="abs kr" style="left:86px;top:290px;font-size:100px;font-weight:900;line-height:1.25;color:{LIGHT}">노래와 노래 사이에<br>이야기가 있습니다</div>
+<div class="abs en" style="left:90px;top:560px;font-size:46px;font-style:italic;color:{PALEGOLD}">A concert told as a story</div>
+<div class="abs" style="left:90px;right:90px;top:680px;border-top:3px solid {GOLD2};padding-top:36px;font-size:36px;line-height:1.8;color:{LIGHT}">
+배우의 나레이션이 장면을 열고, 노래가 그 마음을 이어 갑니다.<br>
+<b style="color:{PALEGOLD}">배우</b> 김신실 &nbsp; <b style="color:{PALEGOLD}">연출</b> 박문수<br>
+<span class="en" style="font-size:34px;font-style:italic;color:{PALEGOLD}">Live narration and stage direction weave the songs together</span></div>
+<div class="note" style="right:96px;top:1030px;font-size:27px;background:{CREAM};color:{INK};transform:rotate(2deg)">손수건은 각자 준비해 주세요</div>
+{bar()}""", dark=True, bg_extra=NIGHTBG)
 
 
 def livestream():
@@ -214,21 +204,15 @@ def livestream():
 {bar()}""", dark=True, bg_extra=NIGHTBG)
 
 
-def nessun():
+def message():
+    """12/12 공연의 메시지: 임마누엘."""
     pid = "2026-12-12-1"
     card(f"{pid}-1", f"""
-<div class="abs" style="left:90px;top:230px">{eyebrow('SONG STORY · 곡 이야기', color=PALEGOLD, line=PALEGOLD)}</div>
-<div class="abs en" style="left:84px;top:290px;font-size:150px;font-weight:700;font-style:italic;line-height:1;color:{LIGHT}">Nessun<br>Dorma</div>
-<div class="abs kr" style="left:90px;top:620px;font-size:58px;font-weight:900;line-height:1.4;color:{PALEGOLD}">“아무도 잠들지 말라”가<br>왜 성탄 음악회에?</div>
-<div class="abs" style="left:90px;top:840px;font-size:32px;line-height:1.75;color:{LIGHT}">넘겨 보세요. 답은 마지막 한 단어에 있습니다.</div>
-{bar()}""", dark=True, page="01 / 02", bg_extra=NIGHTBG)
-    card(f"{pid}-2", f"""
-<div class="abs" style="left:90px;top:230px">{eyebrow('PUCCINI · TURANDOT')}</div>
-<div class="abs kr" style="left:86px;top:290px;font-size:64px;font-weight:900;line-height:1.4;color:{INK}">가장 긴 밤을 지나<br>“새벽이 오면<br>나는 이기리라”</div>
-<div class="abs en" style="left:90px;top:600px;font-size:76px;font-weight:700;font-style:italic;color:{GOLD}">“Vincerò!”</div>
-<div class="abs" style="left:90px;right:90px;top:740px;border-top:3px solid {GOLD2};padding-top:32px;font-size:32px;line-height:1.8;color:{BODY}">푸치니의 마지막 오페라 「투란도트」의 아리아.<br>밤새 잠들 수 없는 사람의 노래는 새벽을 향한 확신으로 끝납니다.<br>낯선 땅의 긴 밤을 지나온 우리의 이야기와 닮았습니다.</div>
-<div class="abs kr" style="left:90px;top:1080px;font-size:32px;font-weight:700;color:{INK}">12.20 · 테너 박종현</div>
-""", page="02 / 02")
+<div class="abs" style="left:0;right:0;top:250px">{eyebrow('THE MESSAGE · 이 공연의 이야기', center=True)}</div>
+<div class="abs" style="left:0;right:0;top:330px;text-align:center">{star(80)}</div>
+<div class="abs kr" style="left:80px;right:80px;top:450px;text-align:center;font-size:56px;font-weight:900;line-height:1.55;color:{INK}">바다를 건너 낯선 땅에 온 우리.<br>그 외로움 속에 이웃이 있었고,<br>그 모든 밤에<br>임마누엘 하나님이 함께 계셨습니다.</div>
+<div class="abs en" style="left:80px;right:80px;top:850px;text-align:center;font-size:40px;font-style:italic;line-height:1.4;color:{GOLD}">We crossed the sea to a strange land.<br>In every night, God was with us. Immanuel.</div>
+{bar(False)}""")
 
 
 def dminus7():
@@ -241,36 +225,26 @@ def dminus7():
 {bar()}""", dark=True, bg_extra=NIGHTBG)
 
 
-def choirsongs():
+def invite_card():
+    """12/14 친구에게 보내는 초대 카드 (한/영)."""
     pid = "2026-12-14-1"
     card(f"{pid}-1", f"""
-<div class="abs" style="left:90px;top:230px">{eyebrow('GLORIA CHOIR · 찬양대의 노래')}</div>
-<div class="abs en" style="left:80px;top:280px;font-size:260px;font-weight:700;line-height:1;color:{INK}">8</div>
-<div class="abs kr" style="left:90px;top:560px;font-size:76px;font-weight:900;line-height:1.3;color:{INK}">찬양대가 부르는<br>여덟 곡</div>
-<div class="abs" style="left:90px;top:780px;font-size:34px;line-height:1.75;color:{BODY}">16곡 중 절반을 글로리아 찬양대가 함께합니다.<br>넘겨서 미리 들어 볼 곡을 골라 보세요.</div>
-<div class="note" style="right:96px;top:320px;font-size:28px;background:{INK};color:{LIGHT};transform:rotate(2deg)">요즘 연습이 좀 길어졌습니다</div>
-{bar(False)}""", page="01 / 02")
-    s = lambda t, w: f'<div style="display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:2px solid rgba(242,217,166,.22)"><span class="en" style="font-size:40px;font-weight:600;color:{LIGHT}">{t}</span><span style="font-size:26px;color:{PALEGOLD};white-space:nowrap">{w}</span></div>'
-    card(f"{pid}-2", f"""
-<div class="abs" style="left:90px;top:230px">{eyebrow('SETLIST · 찬양대', color=PALEGOLD, line=PALEGOLD)}</div>
-<div class="abs" style="left:90px;right:90px;top:290px;border-top:3px solid {GOLD2}">
-{s('Come, Adore the Newborn King!', '찬양대')}
-{s('Esta Noche', '테너 박종현과')}
-{s('Nos Galan', '소프라노 송가은과')}
-{s('Cradle Song', '찬양대')}
-{s('All Glory Be to God on High!', '찬양대')}
-{s('Rise Up, Shepherd, Go Tell It!', '찬양대')}
-{s('O Holy Night', '테너 박종현과')}
-{s('Rutter – Rejoice and Be Merry', '찬양대')}
-</div>
-{bar()}""", dark=True, page="02 / 02", bg_extra=NIGHTBG)
+<div class="abs" style="left:0;right:0;top:250px">{eyebrow('AN INVITATION FOR YOU', color=PALEGOLD, line=PALEGOLD, center=True)}</div>
+<div class="abs kr" style="left:60px;right:60px;top:320px;text-align:center;font-size:80px;font-weight:900;line-height:1.3;color:{LIGHT}">이 카드를 받으셨다면,<br>같이 가고 싶다는<br>뜻입니다</div>
+<div class="abs en" style="left:60px;right:60px;top:660px;text-align:center;font-size:44px;font-style:italic;line-height:1.35;color:{PALEGOLD}">If someone sent you this,<br>they&#39;d love to go with you.</div>
+<div class="abs" style="left:150px;right:150px;top:840px;border:2px solid rgba(242,217,166,.7);background:rgba(22,25,56,.5);padding:34px 40px;text-align:center;color:{LIGHT}">
+<div class="kr" style="font-size:40px;font-weight:700">「{TITLE_KO}」</div>
+<div class="en" style="font-size:36px;font-weight:700;margin-top:10px">Sun, Dec 20 · 6:30 PM</div>
+<div style="font-size:28px;color:{PALEGOLD};margin-top:10px">Roslyn Korean Methodist Church · Free admission</div></div>
+<div class="abs kr" style="left:0;right:0;top:1110px;text-align:center;font-size:30px;font-weight:700;color:{PALEGOLD}">거절하기 어렵게 만들었습니다 (다과도 있어요)</div>
+{footer(True)}""", dark=True, bg_extra=NIGHTBG)
 
 
 def director():
     pid = "2026-12-15-1"
     person_slide(f"{pid}-1", "joseph-jin.jpg", "55% 30%", "진요셉", "Joseph Jin", "MUSIC DIRECTOR · 음악감독",
-                 "바이올리니스트이자 지휘자. 서울대학교 졸업, 메네스 음대.<br>2022년부터 로즐린 글로리아 찬양대를 이끌고 있습니다.<br>카네기홀 · 앨리스 털리홀 · 산토리홀 연주",
-                 "「낯선 땅, 거룩한 밤」 음악감독 · 지휘", "01 / 01", dark=True, note="연습 끝나면 다과부터 챙기는 지휘자")
+                 "Violinist &amp; conductor · Seoul National University, Mannes School of Music<br>Music Director, Roslyn Gloria Choir since 2022<br>Carnegie Hall · Alice Tully Hall · Suntory Hall",
+                 "01 / 01", dark=True, note="연습 끝나면 다과부터 챙기는 지휘자")
 
 
 def invitation():
@@ -340,8 +314,8 @@ def tomorrow():
 
 
 def all_():
-    stories(); story_map(); tenor(); sopranos(); trio(); oholynight(); livestream(); nessun()
-    dminus7(); choirsongs(); director(); invitation(); english(); faq(); tomorrow()
+    stories(); story_map(); tenor(); sopranos(); trio(); theatre(); livestream(); message()
+    dminus7(); invite_card(); director(); invitation(); english(); faq(); tomorrow()
 
 
 if __name__ == "__main__":
