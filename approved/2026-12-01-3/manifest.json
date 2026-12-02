@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-01-3",
+ "title": "환영합니다 + 오시는 길",
+ "account": "roslynkmc",
+ "action": "create_carousel_post",
+ "post_at": "승인 직후 세션에서 바로 게시 (2026-12-01 밤)",
+ "approval": "요셉 님이 2026-12-01 21:05 EST에 claude.ai 채팅에서 '전부 승인'",
+ "dispatch": false,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-01-3/2026-12-01-3-1.jpg",
+   "sha256": "967ced8638753183801d1989bcc7006e5de13fae938726ea18c8e5f157f6245f"
+  },
+  {
+   "path": "approved/2026-12-01-3/2026-12-01-3-2.jpg",
+   "sha256": "c7fa87c4d5b2bb41e35b494cc949f1964bc120e4889b401288a35429f0c80758"
+  },
+  {
+   "path": "approved/2026-12-01-3/2026-12-01-3-3.jpg",
+   "sha256": "b43dce63e7fcec702eceb5cf0961f2356b8b35814f989f1602557fc307330053"
+  }
+ ],
+ "caption_file": "approved/2026-12-01-3/caption.txt",
+ "caption_sha256": "9fc64ab222960800201db630bd63c6734f318b798bd59443f754f9c6c1890ff7"
+}

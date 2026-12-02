@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-04-1",
+ "title": "2026 표어: 빛의 자녀들처럼 행하라",
+ "account": "roslynkmc",
+ "action": "create_image_post",
+ "post_at": "2026-12-04T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-01 21:05 EST에 claude.ai 채팅에서 '전부 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-04-1/2026-12-04-1-1.jpg",
+   "sha256": "6cb8018b1ec502e1385f57875fd35223281afaa31ad6553576d9f49bec22bf73"
+  }
+ ],
+ "caption_file": "approved/2026-12-04-1/caption.txt",
+ "caption_sha256": "f3dad28548d7edb62a149bb680d723ab367e3c989f735801407f7660a45d03bc"
+}

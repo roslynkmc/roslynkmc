@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-01-2",
+ "title": "교회 소개: 1997년부터",
+ "account": "roslynkmc",
+ "action": "create_carousel_post",
+ "post_at": "승인 직후 세션에서 바로 게시 (2026-12-01 밤)",
+ "approval": "요셉 님이 2026-12-01 21:05 EST에 claude.ai 채팅에서 '전부 승인'",
+ "dispatch": false,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-01-2/2026-12-01-2-1.jpg",
+   "sha256": "c0d4fe1a1abe8ec33f14711a96b8d8fe95bb6e8488835275337af2b0257e9e45"
+  },
+  {
+   "path": "approved/2026-12-01-2/2026-12-01-2-2.jpg",
+   "sha256": "9b981fc060a0459da5441d8a8222d36ea52c32121bf4b526c406345d7f3de1c0"
+  },
+  {
+   "path": "approved/2026-12-01-2/2026-12-01-2-3.jpg",
+   "sha256": "623149ab87b79a55b19335a89aa2cb7fb726d5243c39b8153426af709d8d503f"
+  },
+  {
+   "path": "approved/2026-12-01-2/2026-12-01-2-4.jpg",
+   "sha256": "1cb4023a763c1d7ca1aeb73d6a1e5084a8da6a74d13c799dff65424da0896457"
+  }
+ ],
+ "caption_file": "approved/2026-12-01-2/caption.txt",
+ "caption_sha256": "3cff09ad39a051e44a9c0f947108e3d8f6320696dc270f3c222c70c65a424351"
+}

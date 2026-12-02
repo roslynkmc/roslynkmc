@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-03-1",
+ "title": "글로리아 찬양대 소개",
+ "account": "roslynkmc",
+ "action": "create_carousel_post",
+ "post_at": "2026-12-03T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-01 21:05 EST에 claude.ai 채팅에서 '전부 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-03-1/2026-12-03-1-1.jpg",
+   "sha256": "9b44ac3d5f0fcc53114e244baf14b38b5289cfa1477feebbe4ebacc021d9fcf4"
+  },
+  {
+   "path": "approved/2026-12-03-1/2026-12-03-1-2.jpg",
+   "sha256": "c8aed737f1d999984d521bb6e4b06a6378cd3ad088f66dee17d64248a9f3a093"
+  }
+ ],
+ "caption_file": "approved/2026-12-03-1/caption.txt",
+ "caption_sha256": "b80d42d82b38e0f1e8ad41d366d387f2b6db980cc181cf07316d95da5ca17c22"
+}
