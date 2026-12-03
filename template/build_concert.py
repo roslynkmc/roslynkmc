@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """로즐린 크리스마스 콘서트 「낯선 땅, 거룩한 밤」 12/20 매일 홍보 시리즈 (v2 톤).
 출처: 프로그램 원본 문서(1aibTnK6...), 출연자 프로필 문서(04_자료/01_사람별), 웹사이트 christmas2026, 교회 소개·인사말 문서.
-확정 안 된 것(5번 곡, 바리톤 이름)은 넣지 않는다.
+확정 안 된 것은 넣지 않는다. (바리톤 송현우 12/3 확정)
 사용: python3 build_concert.py [함수 ...]   (기본: all)
 """
 from build import (render, card, frame, header, footer, photo, star, eyebrow,
@@ -152,6 +152,26 @@ def sopranos():
     person_slide(f"{pid}-3", "juhee-sung.jpg", "50% 18%", "성주희", "Juhee Sung", "SOPRANO",
                  "Opera debut in <i>Die Fledermaus</i> at Seoul Arts Center<br>2nd Prize, Korea Herald Music Competition<br>Korea National University of Arts · Mannes School of Music",
                  "03 / 03")
+
+
+def baritone():
+    """12/10 13:00 바리톤 송현우 (12/3 바이오·사진 받음)."""
+    pid = "2026-12-10-2"
+    person_slide(f"{pid}-1", "hyunwoo-song.jpg", "50% 16%", "송현우", "HyunWoo Song", "BARITONE · 바리톤",
+                 "Papageno · Leporello · Dr. Falke<br>Emerging Artist Award, SAS Performing Arts Competition<br>Peabody Institute · Mannes School of Music",
+                 "01 / 02", dark=True, note="피가로가 로즐린에 옵니다")
+    card(f"{pid}-2", f"""
+<div class="abs" style="left:90px;top:230px">{eyebrow('12.20 STAGE · 이날 부르는 노래')}</div>
+<div class="abs" style="left:90px;right:90px;top:310px;border-top:3px solid {GOLD2};padding-top:40px">
+<div class="cap" style="font-size:28px;color:{GOLD}">ROSSINI · IL BARBIERE DI SIVIGLIA</div>
+<div class="en" style="font-size:76px;font-style:italic;font-weight:600;line-height:1.15;color:{INK};margin-top:10px">Largo al factotum</div>
+<div class="kr" style="font-size:36px;font-weight:700;color:{BODY};margin-top:14px">「세비야의 이발사」 피가로의 노래</div></div>
+<div class="abs" style="left:90px;right:90px;top:640px;border-top:3px solid {GOLD2};padding-top:40px">
+<div class="cap" style="font-size:28px;color:{GOLD}">MOZART · DIE ZAUBERFLÖTE</div>
+<div class="en" style="font-size:76px;font-style:italic;font-weight:600;line-height:1.15;color:{INK};margin-top:10px">Papageno &amp; Papagena</div>
+<div class="kr" style="font-size:36px;font-weight:700;color:{BODY};margin-top:14px">「마술피리」 이중창 · with 소프라노 성주희</div></div>
+<div class="note" style="right:96px;top:950px;font-size:28px;background:{INK};color:{LIGHT};transform:rotate(-2deg)">파파게노를 해 본 바리톤입니다</div>
+{bar(False)}""", page="02 / 02")
 
 
 def trio():
@@ -314,7 +334,7 @@ def tomorrow():
 
 
 def all_():
-    stories(); story_map(); tenor(); sopranos(); trio(); theatre(); livestream(); message()
+    stories(); story_map(); tenor(); sopranos(); baritone(); trio(); theatre(); livestream(); message()
     dminus7(); invite_card(); director(); invitation(); english(); faq(); tomorrow()
 
 
