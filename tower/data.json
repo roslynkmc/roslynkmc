@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 (수) 오후 6:50 뉴욕",
+ "updated": "2026-12-03 (목) 새벽 3:40 뉴욕",
  "system": [
   {
    "name": "Windsor.ai (인스타 게시 엔진)",
@@ -35,36 +35,40 @@
  "todo": [
   {
    "urgency": "high",
-   "what": "메누하 12/3(목) 20:00 리허설 릴스: 클립 아직 없음(리허설 영상 폴더 비어 있음). 내일 오후까지 올리면 편집, 아니면 이번 주는 건너뜀",
-   "where": "Drive 01_메누하/04_자료/20261212 충신교회 리허설 영상",
-   "link": "https://drive.google.com/drive/folders/1SHSVFLKOpSH1RKVWitfyaUVecGSaz-bC"
+   "what": "충신교회 협조 요청서 직접 보내기 (큐시트 챕터 2부터 다음 쪽으로 정리 완료)",
+   "where": "Drive 01_메누하/03_기획",
+   "link": "https://docs.google.com/document/d/1xqxbU3BrsaXJMAr7ja5SLuNUdw3DYtsAyGUV5oUFIj8/edit"
   },
   {
    "urgency": "mid",
-   "what": "Windsor.ai 유료 전환 결정 (12/30 만료 전, Basic $23/월 추천)",
-   "where": "Windsor.ai 요금제",
-   "link": "https://onboard.windsor.ai/connect?next=/app/pricing&user=MjE0OTEyNjIyMA.Z_AE5wPh67KSYiHYUOIUMtXWRWo"
-  },
-  {
-   "urgency": "mid",
-   "what": "최한별 릴스 2개 폴더에 넣고 공유",
-   "where": "인센티브 구조 검토 세션 · 전달 폴더",
-   "link": "https://drive.google.com/drive/folders/14hN7n5ORkBJTMu5ipB_3dpgRyig_KHbK"
-  },
-  {
-   "urgency": "mid",
-   "what": "메누하 12/6 공연 사진 3장, 캐럴 영상 원본(12/9·12/14 릴스)",
+   "what": "메누하 12/6 공연 사진 3장 (12/7 감사 게시물, 12/7 전)",
    "where": "Drive 01_메누하 앙상블/04_자료"
   },
   {
    "urgency": "mid",
-   "what": "메누하 인스타 계획 v3 승인·질문 답변, 김신실·박문수 자료 폴더 링크",
-   "where": "메누하 웹사이트 수정 세션"
+   "what": "메누하 캐럴 연주 영상 2개 + 곡명·연주자 (캘린더 릴스 12/9·12/14, 12/9 전). 없으면 이 두 편은 빼도 됨",
+   "where": "Drive 01_메누하 앙상블/04_자료"
+  },
+  {
+   "urgency": "mid",
+   "what": "Baton 사이트 이메일 문의 버튼: 쓸 주소 정하고 반영 승인",
+   "where": "마케팅 웹사이트 세션"
+  },
+  {
+   "urgency": "mid",
+   "what": "로즐린 프로그램북 광고 추가로 받기 (11~12쪽, 12쪽 중철 맞추기)",
+   "where": "Canva 2026 로즐린 크리스마스 프로그램북",
+   "link": "https://www.canva.com/d/HSMqs1Okj3y0cNZ"
   },
   {
    "urgency": "low",
-   "what": "로즐린 8·9번 바리톤 이름 확정 (5번 Bell Song·윤리나 확정, 로즐린 승인 게시물엔 곡명 영향 없음 확인)",
-   "where": "확정되면 원본 문서→웹사이트→프로그램 공개 게시물 자동 진행"
+   "what": "로즐린 바리톤 이름, 김신실·박문수·바리톤 프로필 자료",
+   "where": "확정되면 원본 문서→웹사이트→프로그램북 한 번에 반영"
+  },
+  {
+   "urgency": "low",
+   "what": "아뮈제 모집 광고: 오디션 일정·장소·신청 방법, 창단 2017년 맞는지, 게시 채널·날짜",
+   "where": "Drive 03_아뮈제 앙상블/03_기획"
   },
   {
    "urgency": "low",
@@ -73,9 +77,9 @@
   },
   {
    "urgency": "low",
-   "what": "Baton 웹사이트 문구 '음악인 + 음악 단체'로 맞출지 결정",
-   "where": "원하시면 시안·미리보기 만들어 승인 요청",
-   "link": ""
+   "what": "최한별 릴스 2개 폴더에 넣고 공유",
+   "where": "전달 폴더",
+   "link": "https://drive.google.com/drive/folders/14hN7n5ORkBJTMu5ipB_3dpgRyig_KHbK"
   }
  ],
  "schedule": [
@@ -407,6 +411,7 @@
   }
  ],
  "log": [
+  "12/3 새벽: 로즐린 5번 곡 Bell Song 웹사이트·큐시트·프로그램북 반영, 새 프로그램북(10쪽+아뮈제 전면 광고), 충신교회 큐시트 2쪽 분리, 12/4 옛 디자인 예약 끔, 아침 8:55 한 장 브리핑 메일 시작",
   "12/2 18:45 점검: GitHub 동기화, 인스타 3계정 연결, 큐 3개 이상 없음, 로즐린 스토리 게시 확인, 프로그램 5번 곡 변경이 로즐린 게시물에 영향 없음 확인",
   "12/2 로즐린 기본 정보 3개 게시, SAVE THE DATE 스토리 게시(13:00)",
   "12/2 로즐린 콘서트 홍보 21개 예약 (Drive 승인 목록, sha256 검증)",
