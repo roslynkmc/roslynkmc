@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-10-2",
+ "title": "바리톤 송현우",
+ "account": "roslynkmc",
+ "action": "create_carousel_post",
+ "post_at": "2026-12-10T13:00:00-05:00",
+ "approval": "요셉 님이 2026-12-03 18:27 EST에 claude.ai 채팅에서 승인 페이지(바리톤 송현우 반영 승인) 확인 후 '전부 승인'.",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-10-2/2026-12-10-2-1.jpg",
+   "sha256": "a94171d452a0e2a68ca386b7e052fc3a9b6d7fb3be12722bea421f2dfa587d95"
+  },
+  {
+   "path": "approved/2026-12-10-2/2026-12-10-2-2.jpg",
+   "sha256": "582ac5c5e0cd4cb87b0bf15eed36668a6d0192ddd8b797a912d999f468704ea2"
+  }
+ ],
+ "caption_file": "approved/2026-12-10-2/caption.txt",
+ "caption_sha256": "770ade9d9f0e70e5d6cea61eac9c4acddf5921d56fbace5fe6306ed4e7420c89"
+}
