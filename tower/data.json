@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 (목) 새벽 3:40 뉴욕",
+ "updated": "2026-12-03 (목) 오전 8:50 뉴욕",
  "system": [
   {
    "name": "Windsor.ai (인스타 게시 엔진)",
@@ -84,9 +84,9 @@
  ],
  "schedule": [
   {
-   "when": "12/2 수 20:00",
-   "acct": "로즐린",
-   "title": "콘서트 「낯선 땅, 거룩한 밤」 안내 (5장)",
+   "when": "12/3 목 13:00",
+   "acct": "메누하",
+   "title": "「낯선 땅」 리허설 릴스 (64초, 사람 태그 6명 → 앱에서 콜라보)",
    "state": "scheduled"
   },
   {
@@ -96,10 +96,10 @@
    "state": "scheduled"
   },
   {
-   "when": "12/3 목 20:00",
+   "when": "12/4 금 06:00",
    "acct": "메누하",
-   "title": "「낯선 땅」 리허설 비하인드 릴스",
-   "state": "wait"
+   "title": "MENUHA IN SEOUL 서울 공연 안내 (한국 20:00)",
+   "state": "scheduled"
   },
   {
    "when": "12/4 금 13:00",
@@ -108,15 +108,21 @@
    "state": "scheduled"
   },
   {
-   "when": "12/4 금 20:00",
-   "acct": "로즐린",
-   "title": "2026 표어 말씀 카드",
+   "when": "12/4 금 13:00",
+   "acct": "Baton",
+   "title": "Tip · Your first 3 seconds",
+   "state": "scheduled"
+  },
+  {
+   "when": "12/4 금 19:55",
+   "acct": "메누하",
+   "title": "12월 6일, 무대에 서는 사람들 (뉴욕 디자인 최종본)",
    "state": "scheduled"
   },
   {
    "when": "12/4 금 20:00",
-   "acct": "메누하",
-   "title": "12월 6일, 무대에 서는 사람들",
+   "acct": "로즐린",
+   "title": "2026 표어 말씀 카드",
    "state": "scheduled"
   },
   {
@@ -150,6 +156,12 @@
    "state": "scheduled"
   },
   {
+   "when": "12/6 일 20:00",
+   "acct": "Baton",
+   "title": "Services · The full score",
+   "state": "scheduled"
+  },
+  {
    "when": "12/7 월 20:00",
    "acct": "로즐린",
    "title": "테너 박종현",
@@ -168,6 +180,12 @@
    "state": "scheduled"
   },
   {
+   "when": "12/8 화 20:00",
+   "acct": "메누하",
+   "title": "공연 해부 01 다섯 장면 (6장)",
+   "state": "scheduled"
+  },
+  {
    "when": "12/9 수 20:00",
    "acct": "로즐린",
    "title": "앙상블 메누하 피아노 트리오",
@@ -178,36 +196,6 @@
    "acct": "메누하",
    "title": "크리스마스 캘린더 01 릴스",
    "state": "wait"
-  },
-  {
-   "when": "12/2 수 20:00",
-   "acct": "Baton",
-   "title": "Launch · You play. We build the business.",
-   "state": "scheduled"
-  },
-  {
-   "when": "12/4 금 13:00",
-   "acct": "Baton",
-   "title": "Tip · Your first 3 seconds",
-   "state": "scheduled"
-  },
-  {
-   "when": "12/6 일 20:00",
-   "acct": "Baton",
-   "title": "Services · The full score",
-   "state": "scheduled"
-  },
-  {
-   "when": "12/2 수 20:00",
-   "acct": "메누하",
-   "title": "MENUHA IN SEOUL 티저 스토리",
-   "state": "scheduled"
-  },
-  {
-   "when": "12/8 화 20:00",
-   "acct": "메누하",
-   "title": "공연 해부 01 다섯 장면 (6장)",
-   "state": "scheduled"
   }
  ],
  "routines": [
@@ -255,10 +243,10 @@
   },
   {
    "name": "메누하 게시 담당",
-   "when": "매일 10 · 13 · 20시",
+   "when": "매일 6·7·10·13·18·20·22시",
    "home": "관제탑",
    "state": "on",
-   "note": "관제탑판으로 이전 완료 (맥판 정리됨)"
+   "note": "서울 게시물(한국 저녁) 시간대 추가 12/3"
   },
   {
    "name": "메누하 댓글·DM 답장",
@@ -279,7 +267,7 @@
    "when": "12/4 ~ 12/20",
    "home": "맥",
    "state": "on",
-   "note": "그대로 유지"
+   "note": "12/4 20:00 옛 디자인 예약은 꺼짐. 최종본 19:55 관제탑 예약으로 대체"
   },
   {
    "name": "연습 일지 점검·문자",
@@ -411,6 +399,8 @@
   }
  ],
  "log": [
+  "12/3 08:50 점검: 3계정 연결 정상, 로즐린·Baton 12/2 게시물 링크 채움, 12/4 옛 카루셀 예약 꺼짐 확인, rk-ig 푸시 동기화",
+  "12/3 새벽: 메누하 리허설 릴스 최종(4K·낭독·Choongsyn Korean Church·오디오 규격) 13:00 예약, 서울 K1 12/4 06:00로 이동, 메누하 게시 담당 시간대 확대, 12/5 홍보 릴스 미게시 확정",
   "12/3 새벽: 로즐린 5번 곡 Bell Song 웹사이트·큐시트·프로그램북 반영, 새 프로그램북(10쪽+아뮈제 전면 광고), 충신교회 큐시트 2쪽 분리, 12/4 옛 디자인 예약 끔, 아침 8:55 한 장 브리핑 메일 시작",
   "12/2 18:45 점검: GitHub 동기화, 인스타 3계정 연결, 큐 3개 이상 없음, 로즐린 스토리 게시 확인, 프로그램 5번 곡 변경이 로즐린 게시물에 영향 없음 확인",
   "12/2 로즐린 기본 정보 3개 게시, SAVE THE DATE 스토리 게시(13:00)",
