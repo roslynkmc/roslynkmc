@@ -75,121 +75,121 @@
    "when": "12/6 일 10:00",
    "acct": "메누하",
    "title": "12/6 성탄 음악회 당일 스토리",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/6 일 10:00",
    "acct": "로즐린",
    "title": "주일 예배 초대 스토리",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/6 일 13:00",
    "acct": "로즐린",
    "title": "D-14 스토리",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/6 일 20:00",
    "acct": "Baton",
    "title": "Services · The full score",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/7 월 20:00",
    "acct": "로즐린",
    "title": "테너 박종현",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/7 월 20:00",
    "acct": "메누하",
    "title": "12/6 감사 + 다음 무대 (사진 대기)",
-   "state": "hold"
+   "state": "blocked"
   },
   {
    "when": "12/8 화 20:00",
    "acct": "로즐린",
    "title": "소프라노 송가은 · 성주희",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/8 화 20:00",
    "acct": "메누하",
    "title": "공연 해부 01 수정본 12-08-3 (확인 한마디 필요)",
-   "state": "hold"
+   "state": "blocked"
   },
   {
    "when": "12/9 수 06:00",
    "acct": "메누하",
    "title": "서울 무대에 서는 사람들 (K2)",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/9 수 20:00",
    "acct": "로즐린",
    "title": "피아노 트리오 (재승인 필요)",
-   "state": "hold"
+   "state": "blocked"
   },
   {
    "when": "12/10 목 13:00",
    "acct": "로즐린",
    "title": "바리톤 송현우 (재승인 필요)",
-   "state": "hold"
+   "state": "blocked"
   },
   {
    "when": "12/10 목 20:00",
    "acct": "로즐린",
    "title": "음악 + 연극",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/10 목 20:00",
    "acct": "메누하",
    "title": "「고요한 밤」 이야기",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/11 금 06:00",
    "acct": "메누하",
    "title": "성일교회 힐링음악회 (K3)",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/11 금 13:00",
    "acct": "메누하",
    "title": "낯선 땅 D-1 스토리",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/11 금 20:00",
    "acct": "로즐린",
    "title": "유튜브 생중계 안내",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/12 토 07:00",
    "acct": "메누하",
    "title": "서울 하루 전 스토리 (KS2)",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/12 토 10:00",
    "acct": "메누하",
    "title": "낯선 땅 당일 스토리",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/12 토 18:00",
    "acct": "메누하",
    "title": "서울 당일 스토리 (KS3)",
-   "state": "wait"
+   "state": "scheduled"
   },
   {
    "when": "12/12 토 20:00",
    "acct": "로즐린",
    "title": "임마누엘 메시지",
-   "state": "wait"
+   "state": "scheduled"
   }
  ],
  "routines": [
