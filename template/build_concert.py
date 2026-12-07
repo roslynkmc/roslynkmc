@@ -333,6 +333,50 @@ def tomorrow():
 {bar()}""", dark=True, bg_extra=NIGHTBG)
 
 
+def trio_v3():
+    """12/9 20:00 트리오 수정본 (12/5 결정: 4번 트리오 바이올린 진찬희 → 진요셉)."""
+    pid = "2026-12-09-2"
+    card(f"{pid}-1", f"""
+<div class="abs" style="left:90px;top:230px">{eyebrow('ENSEMBLE MENUHA · 앙상블 메누하', color=PALEGOLD, line=PALEGOLD)}</div>
+<div class="abs kr" style="left:86px;top:290px;font-size:96px;font-weight:900;line-height:1.25;color:{LIGHT}">피아노, 바이올린,<br>첼로</div>
+<div class="abs en" style="left:90px;top:540px;font-size:54px;font-style:italic;color:{PALEGOLD}">Piano · Violin · Cello</div>
+<div class="abs" style="left:90px;top:640px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;width:900px">
+<div style="height:300px;background:url({(__import__('build').SRC / 'jihye-yang.jpg').as_uri()}) 50% 25%/cover"></div>
+<div style="height:300px;background:url({(__import__('build').SRC / 'joseph-jin.jpg').as_uri()}) 55% 30%/cover"></div>
+<div style="height:300px;background:url({(__import__('build').SRC / 'eunae-jin.jpg').as_uri()}) 60% 25%/cover"></div></div>
+<div class="abs" style="left:90px;top:960px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;width:900px">
+<div class="kr" style="font-size:34px;font-weight:700;color:{LIGHT}">양지혜</div><div class="kr" style="font-size:34px;font-weight:700;color:{LIGHT}">진요셉</div><div class="kr" style="font-size:34px;font-weight:700;color:{LIGHT}">진은애</div></div>
+<div class="note" style="right:96px;top:1030px;font-size:27px;background:{CREAM};color:{INK};transform:rotate(-2deg)">첼로는 자리를 하나 더 차지합니다</div>
+{bar()}""", dark=True, page="01 / 04", bg_extra=NIGHTBG)
+    person_slide(f"{pid}-2", "jihye-yang.jpg", "50% 22%", "양지혜", "Jihye Yang", "PIANO · 피아노",
+                 "Mannes School of Music, M.M. Classical Piano<br>Carnegie Hall · Alice Tully Hall<br>Accompanist, Roslyn Gloria Choir", "02 / 04")
+    person_slide(f"{pid}-3", "joseph-jin.jpg", "55% 30%", "진요셉", "Joseph Jin", "VIOLIN · 바이올린",
+                 "Music Director of this concert<br>Seoul National University · Mannes School of Music<br>Carnegie Hall · Alice Tully Hall · Suntory Hall", "03 / 04",
+                 note="지휘봉 내려놓고 바이올린 듭니다")
+    person_slide(f"{pid}-4", "eunae-jin.jpg", "62% 22%", "진은애", "Eunae Jin", "CELLO · 첼로",
+                 "Artist Diploma, Curtis Institute of Music<br>M.M., The Juilliard School<br>Carnegie Hall · Kennedy Center", "04 / 04")
+
+
+def baritone_v3():
+    """12/10 13:00 바리톤 수정본 (12/5 결정: Largo al factotum → Bizet Toreador Song)."""
+    pid = "2026-12-10-3"
+    person_slide(f"{pid}-1", "hyunwoo-song.jpg", "50% 16%", "송현우", "HyunWoo Song", "BARITONE · 바리톤",
+                 "Papageno · Leporello · Dr. Falke<br>Emerging Artist Award, SAS Performing Arts Competition<br>Peabody Institute · Mannes School of Music",
+                 "01 / 02", dark=True, note="투우사가 로즐린에 옵니다")
+    card(f"{pid}-2", f"""
+<div class="abs" style="left:90px;top:230px">{eyebrow('12.20 STAGE · 이날 부르는 노래')}</div>
+<div class="abs" style="left:90px;right:90px;top:310px;border-top:3px solid {GOLD2};padding-top:40px">
+<div class="cap" style="font-size:28px;color:{GOLD}">BIZET · CARMEN</div>
+<div class="en" style="font-size:76px;font-style:italic;font-weight:600;line-height:1.15;color:{INK};margin-top:10px">Toreador Song</div>
+<div class="kr" style="font-size:36px;font-weight:700;color:{BODY};margin-top:14px">「카르멘」 투우사의 노래 «Votre toast»</div></div>
+<div class="abs" style="left:90px;right:90px;top:640px;border-top:3px solid {GOLD2};padding-top:40px">
+<div class="cap" style="font-size:28px;color:{GOLD}">MOZART · DIE ZAUBERFLÖTE</div>
+<div class="en" style="font-size:76px;font-style:italic;font-weight:600;line-height:1.15;color:{INK};margin-top:10px">Papageno &amp; Papagena</div>
+<div class="kr" style="font-size:36px;font-weight:700;color:{BODY};margin-top:14px">「마술피리」 이중창 · with 소프라노 성주희</div></div>
+<div class="note" style="right:96px;top:950px;font-size:28px;background:{INK};color:{LIGHT};transform:rotate(-2deg)">파파게노를 해 본 바리톤입니다</div>
+{bar(False)}""", page="02 / 02")
+
+
 def all_():
     stories(); story_map(); tenor(); sopranos(); baritone(); trio(); theatre(); livestream(); message()
     dminus7(); invite_card(); director(); invitation(); english(); faq(); tomorrow()
