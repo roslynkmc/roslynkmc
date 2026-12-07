@@ -4,7 +4,7 @@
  "account": "roslynkmc",
  "action": "create_image_post",
  "post_at": "2026-12-10T20:00:00-05:00",
- "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인' / 2026-12-02 진요셉 지시로 캡션 끝에 Baton Marketing 크레딧 한 줄 추가(그 외 동일).",
+ "approval": "요셉 님이 2026-12-02 10:42 EST에 claude.ai 채팅에서 미리보기 페이지(v3) 확인 후 '다 승인' / 2026-12-02 진요셉 지시로 캡션 끝에 Baton Marketing 크레딧 한 줄 추가(그 외 동일). / 2026-12-07 진요셉 지시('그렇게 확정해서 … 인스타그램 게시물도 다 업데이트')로 캡션에 배우 김신실 소개 한 문단과 영문 이름(Sinsil Kim, Moonsoo Park) 추가. 이미지는 그대로.",
  "dispatch": true,
  "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
  "images": [
@@ -14,5 +14,5 @@
   }
  ],
  "caption_file": "approved/2026-12-10-1/caption.txt",
- "caption_sha256": "b9030dd7dd011f744a7e08a1ffb848fbc6c37cfb281ae704f5fda5471bc22db6"
+ "caption_sha256": "90c00673b7d151514a8a6cd47b2a02d6c8dc3193d72b89c335e4b07ed1a4bc85"
 }
