@@ -377,6 +377,14 @@ def baritone_v3():
 {bar(False)}""", page="02 / 02")
 
 
+def director_v2():
+    """12/15 20:00 음악감독 수정본 (12/8 진요셉 요청: 바이올린 프로필 사진 교체)."""
+    pid = "2026-12-15-2"
+    person_slide(f"{pid}-1", "joseph-jin-violin.jpg", "50% 10%", "진요셉", "Joseph Jin", "MUSIC DIRECTOR · 음악감독",
+                 "Violinist &amp; conductor · Seoul National University, Mannes School of Music<br>Music Director, Roslyn Gloria Choir since 2022<br>Carnegie Hall · Alice Tully Hall · Suntory Hall",
+                 "01 / 01", dark=True, note="연습 끝나면 다과부터 챙기는 지휘자")
+
+
 def all_():
     stories(); story_map(); tenor(); sopranos(); baritone(); trio(); theatre(); livestream(); message()
     dminus7(); invite_card(); director(); invitation(); english(); faq(); tomorrow()
