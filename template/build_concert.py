@@ -342,7 +342,7 @@ def trio_v3():
 <div class="abs en" style="left:90px;top:540px;font-size:54px;font-style:italic;color:{PALEGOLD}">Piano · Violin · Cello</div>
 <div class="abs" style="left:90px;top:640px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;width:900px">
 <div style="height:300px;background:url({(__import__('build').SRC / 'jihye-yang.jpg').as_uri()}) 50% 25%/cover"></div>
-<div style="height:300px;background:url({(__import__('build').SRC / 'joseph-jin.jpg').as_uri()}) 55% 30%/cover"></div>
+<div style="height:300px;background:url({(__import__('build').SRC / 'joseph-jin-violin.jpg').as_uri()}) 45% 22%/cover"></div>
 <div style="height:300px;background:url({(__import__('build').SRC / 'eunae-jin.jpg').as_uri()}) 60% 25%/cover"></div></div>
 <div class="abs" style="left:90px;top:960px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;width:900px">
 <div class="kr" style="font-size:34px;font-weight:700;color:{LIGHT}">양지혜</div><div class="kr" style="font-size:34px;font-weight:700;color:{LIGHT}">진요셉</div><div class="kr" style="font-size:34px;font-weight:700;color:{LIGHT}">진은애</div></div>
@@ -350,7 +350,7 @@ def trio_v3():
 {bar()}""", dark=True, page="01 / 04", bg_extra=NIGHTBG)
     person_slide(f"{pid}-2", "jihye-yang.jpg", "50% 22%", "양지혜", "Jihye Yang", "PIANO · 피아노",
                  "Mannes School of Music, M.M. Classical Piano<br>Carnegie Hall · Alice Tully Hall<br>Accompanist, Roslyn Gloria Choir", "02 / 04")
-    person_slide(f"{pid}-3", "joseph-jin.jpg", "55% 30%", "진요셉", "Joseph Jin", "VIOLIN · 바이올린",
+    person_slide(f"{pid}-3", "joseph-jin-violin.jpg", "50% 10%", "진요셉", "Joseph Jin", "VIOLIN · 바이올린",
                  "Music Director of this concert<br>Seoul National University · Mannes School of Music<br>Carnegie Hall · Alice Tully Hall · Suntory Hall", "03 / 04",
                  note="지휘봉 내려놓고 바이올린 듭니다")
     person_slide(f"{pid}-4", "eunae-jin.jpg", "62% 22%", "진은애", "Eunae Jin", "CELLO · 첼로",
