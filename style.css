@@ -49,6 +49,7 @@ nav li a:hover,nav li a:focus-visible,nav li a[aria-current]{background:rgba(255
 .feature .meta{margin:16px 0 0;color:var(--mute)}
 .feature .more{margin-top:20px;font-weight:500;color:var(--berry)}
 .feature:hover .more{text-decoration:underline}
+.rsvp{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:18px 0 0}.rsvp span{color:var(--mute);font-size:15px}
 
 /* 예배 시간 */
 .two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
