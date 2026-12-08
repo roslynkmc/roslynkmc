@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-09-2",
+ "title": "앙상블 메누하: 피아노 트리오 (바이올린 진요셉)",
+ "account": "roslynkmc",
+ "action": "create_carousel_post",
+ "post_at": "2026-12-09T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-08 11:2x EST에 claude.ai 채팅에서 새 바이올린 사진 미리보기 확인 후 '둘 다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-09-2/2026-12-09-2-1.jpg",
+   "sha256": "75e9de926528adff2641d551b8fa92739382a3d819687eb74ec338da7b58b240"
+  },
+  {
+   "path": "approved/2026-12-09-2/2026-12-09-2-2.jpg",
+   "sha256": "8804175ece3c517d8e604b638c88fed922ce5bf2327d6b5c02417d76935083f1"
+  },
+  {
+   "path": "approved/2026-12-09-2/2026-12-09-2-3.jpg",
+   "sha256": "6ff4859f70c9686e72fac6374b277ac4c21ddb07b48e48f3e10737865576d764"
+  },
+  {
+   "path": "approved/2026-12-09-2/2026-12-09-2-4.jpg",
+   "sha256": "327bc7a515072edc49aa1e9f664da0f14e9309947581cd462e2fb0aca36461c3"
+  }
+ ],
+ "caption_file": "approved/2026-12-09-2/caption.txt",
+ "caption_sha256": "8b64244b9f658be55a6963aceba4dd3d67d3a178bdce586b3f7d27fb7010bf04"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-15-2",
+ "title": "음악감독 진요셉 (바이올린 사진 교체)",
+ "account": "roslynkmc",
+ "action": "create_image_post",
+ "post_at": "2026-12-15T20:00:00-05:00",
+ "approval": "요셉 님이 2026-12-08 11:2x EST에 claude.ai 채팅에서 새 바이올린 사진 미리보기 확인 후 '둘 다 승인'",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-15-2/2026-12-15-2-1.jpg",
+   "sha256": "07da6bad9b7c8297501cdf2577eeb6221d5aacfad6b9fc54cfddb264979051e5"
+  }
+ ],
+ "caption_file": "approved/2026-12-15-2/caption.txt",
+ "caption_sha256": "9f18bb4e0f3dc0e13768832b04b92d720f9d650dd1ae1f5d6609699aa02810e5"
+}
