@@ -301,7 +301,7 @@ def concert():
 <div class="abs" style="left:90px;right:90px;top:480px;border-top:3px solid {GOLD2}">
 {feat('1', '합창', 'Choir', '로즐린 글로리아 찬양대가 성탄의 노래로 문을 엽니다.')}
 {feat('2', '아리아', 'Opera Singers', '소프라노와 테너 솔리스트가 아리아와 성가를 부릅니다.')}
-{feat('3', '연극', 'Theatre', '배우의 나레이션이 16곡을 하나의 이야기로 잇습니다.')}
+{feat('3', '연극', 'Theatre', '배우의 나레이션이 15곡을 하나의 이야기로 잇습니다.')}
 </div>
 <div class="note" style="right:96px;top:1080px;font-size:28px;background:{INK};color:{LIGHT};transform:rotate(-2deg)">80분, 인터미션 없이 쭉 갑니다</div>
 """, page="02 / 05")
@@ -310,7 +310,7 @@ def concert():
 <div class="abs" style="left:90px;top:230px">{eyebrow('THE STORY · 이야기', color=PALEGOLD, line=PALEGOLD)}</div>
 <div class="abs kr" style="left:86px;top:300px;right:90px;font-size:68px;font-weight:900;line-height:1.45;color:{LIGHT}">바다를 건너<br>낯선 땅에 온<br>우리의 외로움에서</div>
 <div class="abs kr" style="left:86px;top:670px;right:90px;font-size:68px;font-weight:900;line-height:1.45;color:{PALEGOLD}">이웃의 사랑을 지나<br>임마누엘까지.</div>
-<div class="abs" style="left:90px;top:960px;font-size:32px;line-height:1.7;color:{LIGHT};opacity:.88">이민자의 성탄을 노래하는 16곡의 이야기<br><span class="en" style="font-size:38px;font-style:italic;color:{PALEGOLD}">A Christmas story for everyone far from home.</span></div>
+<div class="abs" style="left:90px;top:960px;font-size:32px;line-height:1.7;color:{LIGHT};opacity:.88">이민자의 성탄을 노래하는 15곡의 이야기<br><span class="en" style="font-size:38px;font-style:italic;color:{PALEGOLD}">A Christmas story for everyone far from home.</span></div>
 <div class="abs" style="right:96px;top:300px">{star(90, PALEGOLD)}</div>
 """, dark=True, page="03 / 05", bg_extra=night)
 
