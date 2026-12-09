@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-09-3",
+ "title": "앙상블 메누하: 피아노 트리오 (Liebesleid 삭제 반영)",
+ "account": "roslynkmc",
+ "action": "create_carousel_post",
+ "post_at": "2026-12-09T20:00:00-05:00",
+ "approval": "2026-12-09-2(요셉 님 12/8 11:2x EST 채팅 '둘 다 승인')에서 캡션의 '(솔로: Kreisler – Liebesleid)'만 삭제, 이미지 4장 동일. 12/8 요셉 님 결정 Liebesleid 삭제 반영 · 12/9 요셉 님 '나한테 승인받지말고 다 진행해'(프로그램북 창 전달), 관제탑 대조 확인",
+ "dispatch": true,
+ "sheet_id": "1OYZfh-pbJMSaesY0vVmRarBrhHTwAzYEU5iU3CjtGDI",
+ "images": [
+  {
+   "path": "approved/2026-12-09-3/2026-12-09-3-1.jpg",
+   "sha256": "75e9de926528adff2641d551b8fa92739382a3d819687eb74ec338da7b58b240"
+  },
+  {
+   "path": "approved/2026-12-09-3/2026-12-09-3-2.jpg",
+   "sha256": "8804175ece3c517d8e604b638c88fed922ce5bf2327d6b5c02417d76935083f1"
+  },
+  {
+   "path": "approved/2026-12-09-3/2026-12-09-3-3.jpg",
+   "sha256": "6ff4859f70c9686e72fac6374b277ac4c21ddb07b48e48f3e10737865576d764"
+  },
+  {
+   "path": "approved/2026-12-09-3/2026-12-09-3-4.jpg",
+   "sha256": "327bc7a515072edc49aa1e9f664da0f14e9309947581cd462e2fb0aca36461c3"
+  }
+ ],
+ "caption_file": "approved/2026-12-09-3/caption.txt",
+ "caption_sha256": "bb630282cda0173e6e3f64d29b6fae0a459018ed0b7688a9aa9c959d553de337"
+}
